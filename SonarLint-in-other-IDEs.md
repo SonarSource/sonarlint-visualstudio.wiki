@@ -14,10 +14,24 @@ However, it is still possible to use the Sonar C# and VB.NET analyzers in those 
 The NuGet package id for the Sonar C# rules is [SonarAnalyzer.CSharp](https://www.nuget.org/packages/SonarAnalyzer.CSharp/).
 The NuGet package id for the Sonar VB.NET rules is [SonarAnalyzer.VisualBasic](https://www.nuget.org/packages/SonarAnalyzer.VisualBasic)
 
-Follow the links below for instructions on how to use NuGet analyzer packages in each of the IDEs:
+See below for information on setting up analysis in specific IDEs.
 * Rider - [JetBrains documentation](https://www.jetbrains.com/help/rider/Using_NET_Compiler_Analyzers.html)
-* Visual Studio for Mac - [StackOverflow post](https://stackoverflow.com/questions/49693416/visual-studio-for-mac-support-of-roslyn-analyzers)
 * Visual Studio Code - [OmniSharp blog post from April 2019](https://www.strathweb.com/2019/04/roslyn-analyzers-in-code-fixes-in-omnisharp-and-vs-code/)
 
+### Visual Studio for Mac
+To configure a project to use the Sonar C# analyser, edit the project file to include the following XML:
 
+```
+  <!-- Import and configure the SonarC# analyzer -->
+  <PropertyGroup>
+    <SonarAnalyzerVersion>8.2.0.14119</SonarAnalyzerVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="SonarAnalyzer.CSharp" Version="$(SonarAnalyzerVersion)" />
+    <Analyzer Include="$(NuGetPackageRoot)SonarAnalyzer.CSharp/$(SonarAnalyzerVersion)/analyzers/*.dll" Visible="false" />
+  </ItemGroup>
+```
 
+Use `SonarAnalyzer.VisualBasic` instead of `SonarAnalyzer.CSharp` to configure the Sonar VB.NET analyser. 
+
+Note: you can add references to NuGet packages through the UI but that will not add the necessary `Analzyer`entries in the project file - you would still have to add them manually by editing the project file. See this [StackOverflow post](https://stackoverflow.com/questions/49693416/visual-studio-for-mac-support-of-roslyn-analyzers) for more information.
