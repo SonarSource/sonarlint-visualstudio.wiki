@@ -32,6 +32,8 @@ To configure a project to use the Sonar C# analyser, edit the project file to in
   </ItemGroup>
 ```
 
-Use `SonarAnalyzer.VisualBasic` instead of `SonarAnalyzer.CSharp` to configure the Sonar VB.NET analyser. 
+Use `SonarAnalyzer.VisualBasic` instead of `SonarAnalyzer.CSharp` to configure the Sonar VB.NET analyser.
+
+Note: Visual Studio for Mac supports [Directory.Build.props](https://docs.microsoft.com/en-us/visualstudio/msbuild/customize-your-build?view=vs-2019#directorybuildprops-and-directorybuildtargets) files so instead of editing every project file you could create a single `Directory.Build.props` file at solution level or repo level that will apply to all projects in the solution/repo.
 
 Note: you can add references to NuGet packages through the UI but that will not add the necessary `Analzyer`entries in the project file - you would still have to add them manually by editing the project file. See this [StackOverflow post](https://stackoverflow.com/questions/49693416/visual-studio-for-mac-support-of-roslyn-analyzers) for more information.
