@@ -15,8 +15,12 @@ The NuGet package id for the Sonar C# rules is [SonarAnalyzer.CSharp](https://ww
 The NuGet package id for the Sonar VB.NET rules is [SonarAnalyzer.VisualBasic](https://www.nuget.org/packages/SonarAnalyzer.VisualBasic)
 
 See below for information on setting up analysis in specific IDEs.
-* Rider - [JetBrains documentation](https://www.jetbrains.com/help/rider/Using_NET_Compiler_Analyzers.html)
-* Visual Studio Code - [OmniSharp blog post from April 2019](https://www.strathweb.com/2019/04/roslyn-analyzers-in-code-fixes-in-omnisharp-and-vs-code/)
+
+### Rider
+See the [JetBrains documentation](https://www.jetbrains.com/help/rider/Using_NET_Compiler_Analyzers.html).
+
+### Visual Studio Code
+See the [OmniSharp blog post from April 2019](https://www.strathweb.com/2019/04/roslyn-analyzers-in-code-fixes-in-omnisharp-and-vs-code/).
 
 ### Visual Studio for Mac
 To configure a project to use the Sonar C# analyser, edit the project file to include the following XML:
@@ -34,6 +38,6 @@ To configure a project to use the Sonar C# analyser, edit the project file to in
 
 Use `SonarAnalyzer.VisualBasic` instead of `SonarAnalyzer.CSharp` to configure the Sonar VB.NET analyser.
 
-Note: Visual Studio for Mac supports [Directory.Build.props](https://docs.microsoft.com/en-us/visualstudio/msbuild/customize-your-build?view=vs-2019#directorybuildprops-and-directorybuildtargets) files so instead of editing every project file you could create a single `Directory.Build.props` file at solution level or repo level that will apply to all projects in the solution/repo.
+Note: instead of editing every project file you could create a single [Directory.Build.props](https://docs.microsoft.com/en-us/visualstudio/msbuild/customize-your-build?view=vs-2019#directorybuildprops-and-directorybuildtargets) file at solution level or repo level that will apply to all projects in the solution/repo.
 
 Note: you can add references to NuGet packages through the UI but that will not add the necessary `Analzyer`entries in the project file - you would still have to add them manually by editing the project file. See this [StackOverflow post](https://stackoverflow.com/questions/49693416/visual-studio-for-mac-support-of-roslyn-analyzers) for more information.
