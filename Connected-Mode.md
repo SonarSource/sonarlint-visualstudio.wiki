@@ -1,13 +1,13 @@
 # Overview
 You can connect SonarLint to SonarQube >= 6.7 or SonarCloud to benefit from the same rules and settings that are used to inspect your project on the server. SonarLint then hides in VS the issues that are marked as **Won’t Fix**, **False Positive** or **Fixed**.
 
-_Note: connected mode does not push issues to the server. Rather, its purpose is to configure the IDE so that it uses the same settings as the server.
+Note: connected mode does not push issues to the server. Rather, its purpose is to configure the IDE so that it uses the same settings as the server.
 
 ## Supported project types
 The following Visual Studio project types are supported: C# (.csproj), VB.NET (.vbproj), and C++ (*.vxcproj).
 CMake projects are not supported.
 
-_Note: support for *.vcxproj files was added in v4.15._
+Note: support for *.vcxproj files was added in v4.15._
 
 # Setting up connected mode
 #### Step (1) Open the Team Explorer Home tab and click on the SonarQube icon
@@ -63,8 +63,8 @@ You can manually trigger a fetch by clicking 'Update' in the context menu of the
 
 The suppressions will be applied next time an analysis is triggered.
 
-_Note: a suppressed issue might still appear in Visual Studio if the code is different from when it was analyzed on SonarQube/SonarCloud. 
-_Note: there is a known issue in which suppressed issues can still be shown for C# and VB.Net. See SLVS-1005 for more information.
+Note: a suppressed issue might still appear in Visual Studio if the code is different from when it was analyzed on SonarQube/SonarCloud. 
+Note: there is a known issue in which suppressed issues can still be shown for C# and VB.Net. See SLVS-1005 for more information.
 
 # Updating the local configuration files
 The local Connected Mode configuration files can get out of step with settings on the SonarQube server/SonarCloud e.g. if the Quality Profile for the project is changed on the server.
