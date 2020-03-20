@@ -7,7 +7,7 @@ Note: connected mode does not push issues to the server. Rather, its purpose is 
 The following Visual Studio project types are supported: C# (.csproj), VB.NET (.vbproj), and C++ (*.vxcproj).
 CMake projects are not supported.
 
-Note: support for *.vcxproj files was added in v4.15._
+_Note: support for *.vcxproj files was added in v4.15._
 
 # Setting up connected mode
 #### Step (1) Open the Team Explorer Home tab and click on the SonarQube icon
@@ -57,6 +57,7 @@ TODO
 
 # Retrieving suppressed issues from the server
 SonarLint will automatically fetch suppressed issues when the bound solution is opened in Visual Studio, and will periodically check for changes every 10 minutes.
+
 You can manually trigger a fetch by clicking 'Update' in the context menu of the SonarQube tab in the Team Explorer window:
 
 [[images/ConnectedMode/CM_RefreshBinding_v4_14.png|alt=Connected mode update settings context menu]]
@@ -64,7 +65,8 @@ You can manually trigger a fetch by clicking 'Update' in the context menu of the
 The suppressions will be applied next time an analysis is triggered.
 
 Note: a suppressed issue might still appear in Visual Studio if the code is different from when it was analyzed on SonarQube/SonarCloud. 
-Note: there is a known issue in which suppressed issues can still be shown for C# and VB.Net. See SLVS-1005 for more information.
+
+Note: there is a known issue in which suppressed issues can still be shown for C# and VB.Net. See [SLVS-1005](https://github.com/SonarSource/sonarlint-visualstudio/issues/1005) for more information.
 
 # Updating the local configuration files
 The local Connected Mode configuration files can get out of step with settings on the SonarQube server/SonarCloud e.g. if the Quality Profile for the project is changed on the server.
