@@ -1,7 +1,7 @@
 # Overview
-You can connect SonarLint to SonarQube >= 6.7 or SonarCloud to benefit from the same rules and settings that are used to inspect your project on the server. SonarLint then hides in VS the issues that are marked as **Won’t Fix** or **False Positive**.
+You can connect SonarLint to SonarQube >= 6.7 or SonarCloud to benefit from the same rules and settings that are used to inspect your project on the server. SonarLint then hides in VS the issues that are marked as **Won’t Fix**, **False Positive** or **Fixed**.
 
-Note: connected mode does not push issues to the server. Rather, its purpose is to configure the IDE so that it uses the same settings as the server.
+_Note: connected mode does not push issues to the server. Rather, its purpose is to configure the IDE so that it uses the same settings as the server.
 
 ## Supported project types
 The following Visual Studio project types are supported: C# (.csproj), VB.NET (.vbproj), and C++ (*.vxcproj).
@@ -55,6 +55,17 @@ SonarLint will then fetch the required settings from the server and create local
 ### Connected Mode configuration files
 TODO
 
+# Retrieving suppressed issues from the server
+SonarLint will automatically fetch suppressed issues when the bound solution is opened in Visual Studio, and will periodically check for changes every 10 minutes.
+You can manually trigger a fetch by clicking 'Update' in the context menu of the SonarQube tab in the Team Explorer window:
+
+[[images/ConnectedMode/CM_RefreshBinding_v4_14.png|alt=Connected mode update settings context menu]]
+
+The suppressions will be applied next time an analysis is triggered.
+
+_Note: a suppressed issue might still appear in Visual Studio if the code is different from when it was analyzed on SonarQube/SonarCloud. 
+_Note: there is a known issue in which suppressed issues can still be shown for C# and VB.Net. See SLVS-1005 for more information.
+
 # Updating the local configuration files
 The local Connected Mode configuration files can get out of step with settings on the SonarQube server/SonarCloud e.g. if the Quality Profile for the project is changed on the server.
 
@@ -62,7 +73,7 @@ SonarLint will automatically check whether the server configuration has changed 
 
 [[images/ConnectedMode/CM_OutOfDateConfig_v4_14.png|alt=Out of date project configuration warning message]]
 
-Alternatively, you can manually trigger an update from a context menu from the SonarQube tab in the Team Explorer window:
+Alternatively, you can manually trigger an update from a context menu of the SonarQube tab in the Team Explorer window:
 
 [[images/ConnectedMode/CM_RefreshBinding_v4_14.png|alt=Connected mode update settings context menu]]
 
