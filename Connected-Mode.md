@@ -52,9 +52,6 @@ To select a project, either double-click on it, or right-click on it and select 
 
 SonarLint will then fetch the required settings from the server and create local configuration files.
 
-### Connected Mode configuration files
-TODO
-
 # Retrieving suppressed issues from the server
 SonarLint will automatically fetch suppressed issues when the bound solution is opened in Visual Studio, and will periodically check for changes every 10 minutes.
 
