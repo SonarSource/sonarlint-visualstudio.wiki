@@ -78,3 +78,13 @@ Alternatively, you can manually trigger an update from a context menu of the Son
 
 # Removing a solution from Connected Mode
 There is not an "unbind" command to disconnect a solution from SonarQube/SonarCloud. Instead, simply delete the `.sonarlint` folder and its contents.
+
+
+# Legacy connected mode
+Prior to version 4.0 (released May 2018), Connected Mode behaved slightly differently:
+* the appropriate NuGet package for the `SonarAnalyzer.CSharp`/`SonarAnalyzer.VisualBasic` analyzer were added to each project
+* the Connected Mode settings were saved in a solution-level folder called `SonarQube` in a file called `SolutionBinding.sqconfig`.
+
+In subsequent versions of SonarLint:
+* the analyzer NuGet packages are no longer installed in any project
+* the settings are saved in a solution-level folder called `.sonarlint` in a file called `[solution name].slconfig`
