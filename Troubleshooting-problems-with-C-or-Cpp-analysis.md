@@ -15,4 +15,6 @@ You can then view the location of the created reproducer file in the SonarLint O
 
 [[images/SLVS_CreateReproducer_OutputPane_v4_21.png|alt=Reproducer information in the SonarLint output pane.]]
 
-**Note:** The reproducer file is re-saved each time the command is invoked. Invoking the command will overwrite the previous reproducer file.
+**Notes:**
+* the reproducer file is regenerated each time the command is invoked. Invoking the command will overwrite the previous reproducer file.
+* running the reproducer will only produce the reproducer file. It will not report any issues for the active C/C++ file.
