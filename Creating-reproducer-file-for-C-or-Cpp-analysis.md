@@ -8,7 +8,7 @@ To create a reproducer, please open Visual Studio's [Command Window](https://doc
 
 While you have a C/C++ file open, type in the command window "Analyze.SonarLint.CFamily.CreateReproducer":
 
-[[images/SLVS_CreateReproducer_v4_21.png|alt=Create reproducer command]]
+[[images/SLVS_CreateReproducer_v4_21.PNG|alt=Create reproducer command]]
 
 You can then view the location of the created reproducer file in the SonarLint Output pane:
 
