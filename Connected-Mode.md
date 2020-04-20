@@ -88,3 +88,7 @@ Prior to version 4.0 (released May 2018), Connected Mode behaved slightly differ
 In subsequent versions of SonarLint:
 * the analyzer NuGet packages are no longer installed in any project
 * the settings are saved in a solution-level folder called `.sonarlint` in a file called `[solution name].slconfig`
+
+# Differences between issues reported in the IDE vs issues reported in SonarQube/SonarCloud
+
+The goal is to have the same issues reported in the IDE as are reported to the server during an analysis run. However, there are a number of reasons why there set of issues can be different - some technical, some bugs, some work that just hasn't been done yet. See ticket [#1336](https://github.com/SonarSource/sonarlint-visualstudio/issues/1336) for a summary of the known issues and their current status.
