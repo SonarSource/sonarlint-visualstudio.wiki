@@ -27,7 +27,7 @@ The format of the settings file is as follows:
       "severity": "Info"
     },
     "cpp:S1199": {
-      "Level": "Off",
+      "level": "Off",
       "severity": "Minor"
     },
     "cpp:SingleGotoOrBreakPerIteration": {
