@@ -21,7 +21,7 @@ _Note: SonarLint only displays status information in the status bar, as shown in
 SonarLint has [450+ rules](https://rules.sonarsource.com/cpp) for C++ and [280+ rules](https://rules.sonarsource.com/c) for C. Most run very quickly and will return issues in under a second. However, some of the more advanced rules that involve semantic analysis can take more than ten seconds to run.
 
 Analysis is performed in the background in a separate process. It should not have a noticeable impact on the user experience in Visual Studio.
-If the analysis is taking too long for a particular file then the analysis process will be terminated. If an analysis for a file is in progress when a new analysis is triggered for that file then the in-progress analysis will be cancelled.
+If the analysis is taking too long for a particular file then the analysis process will be terminated. If an analysis is being re-triggered (e.g. via a re-save of the file), the previous analysis will be cancelled and a new analysis will start.
 
 Prior to v4.22, issues were only displayed in the Error List after all rules had finished processing. As of v4.23, issues are displayed in the _Error List_ as soon as they are available. This means that most issues will appear within a few seconds. However, the status bar may still continue to display the `analyzing xxx.cpp` message for some time until all of the rules have finished processing.
 
