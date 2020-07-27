@@ -54,6 +54,20 @@ In connected mode, the solution is linked to a project in SonarQube/SonarCloud. 
 
 Note: Connected mode is currently only supported for C#, VB.NET, and C++ projects.
 
+### Rule severities
+The rule [severities](https://docs.microsoft.com/en-us/visualstudio/code-quality/use-roslyn-analyzers?view=vs-2019#rule-severity) defined by Visual Studio are different from the rule [severities](https://docs.sonarqube.org/latest/user-guide/issues/) defined by SonarQube/SonarCloud. The mapping from Sonar to VS severities is as follows:
+
+| SonarQube/SonarCloud | Visual Studio |
+|---------------|----------------------|
+|Info | Info |
+|Minor | Info |
+|Major | Warning |
+|Critical | Warning |
+|Blocker | Warning |
+
+By default Sonar `Critical` and `Blocker` issues are not mapped to Visual Studio `Error` as this would cause IDE builds to fail.
+If you are using Connected Mode the rule severities defined the Quality Profile will be used.
+
 ## Contributions
 
 If you would like to see a new feature, please create a new thread in the forum ["Suggest new features"](https://community.sonarsource.com/c/suggestions/features).
