@@ -38,8 +38,6 @@ To enables support for JavaScript analysis, see [Support for Additional Language
 By default SonarLint runs in standalone mode i.e. completely independently of SonarQube/SonarCloud.
 
 #### Choosing which C#/VB.NET rules to run in Standalone mode
-Note: configuring which C++ or JavaScript rules run is not currently supported.
-
 The SonarC# and SonarVB rules are implemented as [Roslyn VSIX analyzers](https://docs.microsoft.com/en-us/visualstudio/code-quality/install-roslyn-analyzers?view=vs-2019), and you can configure which rules are executed using the normal [ruleset](https://docs.microsoft.com/en-us/visualstudio/code-quality/use-roslyn-analyzers?view=vs-2019#rule-sets) mechanism in VS.
 
 #### Choosing which C/C++ rules to run in Standalone mode
@@ -66,6 +64,7 @@ The rule [severities](https://docs.microsoft.com/en-us/visualstudio/code-quality
 |Blocker | Warning |
 
 By default Sonar `Critical` and `Blocker` issues are not mapped to Visual Studio `Error` as this would cause IDE builds to fail.
+You can change that by enabling `Treat warnings as errors` in your project properties in Visual Studio.
 If you are using Connected Mode the rule severities defined the Quality Profile will be used.
 
 ## Contributions
