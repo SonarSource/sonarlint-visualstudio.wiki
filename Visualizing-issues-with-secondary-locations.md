@@ -34,8 +34,8 @@ If you manually close the tool window it will no longer appear and disappear aut
 Selecting a secondary location in the tool window will move the edit cursor to the specified location in the code.
 
 It is also possible to navigate between secondary locations using the keyboard with the following shortcuts:
-Go to next location: Ctrl+Shift+Alt+Q, Ctrl+Shift+Alt+Right Arrow
-Go to next location: Ctrl+Shift+Alt+Q, Ctrl+Shift+Alt+Left Arrow
+* Go to next location: Ctrl+Shift+Alt+Q, Ctrl+Shift+Alt+Right Arrow
+* Go to next location: Ctrl+Shift+Alt+Q, Ctrl+Shift+Alt+Left Arrow
 
 These shortcut key combinations were chosen to avoid conflicts with existing Visual Studio shortcuts and shortcuts in popular third-party extensions. As always, it is possible to customize these shortcuts in Visual Studio. See the MS documentation for more information.
 
