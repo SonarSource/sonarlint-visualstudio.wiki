@@ -47,7 +47,7 @@ It is not always possible to navigate to a location in the code e.g. because the
 
 ### Known issues
 
-SelectedLocation is cleared when the user navigates to a location outside of the Error List scope
+* [#1646](https://github.com/SonarSource/sonarlint-visualstudio/issues/1646): SelectedLocation is cleared when the user navigates to a location outside of the Error List scope
 
-Issue Visualization panel no longer appears and disappears automatically: the panel was likely closed manually and therefore needs to be re-open manually (see “Manually re-opening SonarLint Issue Visualization tool window” section for more information).
+* Issue Visualization panel no longer appears and disappears automatically: the panel was likely closed manually and therefore needs to be re-open manually (see “Manually re-opening SonarLint Issue Visualization tool window” section for more information).
 
