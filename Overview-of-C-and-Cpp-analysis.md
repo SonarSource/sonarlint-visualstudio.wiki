@@ -1,6 +1,8 @@
 
 _Note: this page describes the behaviour of SLVS v4.23+_
 
+_Note: currently only .vcxproj projects are supported. There are tickets to add support for other project types in the backlog e.g. [CMake #903](https://github.com/SonarSource/sonarlint-visualstudio/issues/903)_
+
 C/C++ analysis is triggered when a file is opened or saved. Any existing issues for the document will immediately be removed from the _Error List_. 
 New issues will be added to the _Error List_ incrementally as they are detected.
 
