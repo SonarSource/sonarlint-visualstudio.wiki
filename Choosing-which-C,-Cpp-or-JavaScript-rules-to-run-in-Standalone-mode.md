@@ -1,4 +1,5 @@
 Starting with version 4.13, it is possible to configure which C/C++ rules are executed.
+Starting with version 4.34, it is possible to configure which JavaScript rules are executed (although it is not currently possible to change the default severity or configure the rule parameters).
 
 ## Disabling a rule
 To disable a rule, select an instance of the rule in the Error List and click the `Disable SonarLint rule` command on the context menu:
@@ -36,19 +37,27 @@ The format of the settings file is as follows:
         "maxNumberOfTerminationStatements": "1"
       },
       "severity": "Major"
+    },
+    "javascript:S1135": {
+      "level": "Off"
     }
   }
 }
 ```
 
-The settings file can be used to enable or disable specific C/C++ rules. Currently it cannot be used to enable/disable rules for any other languages, or to change the settings for parameterized rules.
+The settings file can be used to enable or disable rules, configure rule parameters, and change the reported rule severity.
+However, not all options are supported for all languages. See the table below for more information:
 
-The format of the rule key in the file is `[c|cpp]:[rule id]`. The full list of rules is available at https://rules.sonarsource.com/.
+| Language | Enable/disable | Change severity | Configure rule parameters |
+|-|-|-|-|
+| C | Supported | Supported | Supported |
+| C++ | Supported | Supported | Supported |
+| JavaScript | Supported | Not supported. See [#2399](https://github.com/SonarSource/sonarlint-visualstudio/issues/2399). | Not supported. See [#2400](https://github.com/SonarSource/sonarlint-visualstudio/issues/2400). |
 
-The severity of the rule can also be configured (although currently this only affects the label in the `Category` column in the Error List). Valid values are `Blocker`, `Critical`, `Major`, `Minor` and `Info`.
+The format of the rule key in the file is `[c|cpp|javascript]:[rule id]`. The full list of rules is available at https://rules.sonarsource.com/.
 
-The parameter values for rules that have parameters can also be configured in the file.
+Valid severity values are `Blocker`, `Critical`, `Major`, `Minor` and `Info`. Changing the severity of a rule only affects the label in the `Category` column in the Error List.
 
 If the settings file does not contain an entry for a rule then the default setting for the rule in the SonarWay Quality Profile will be used.
 
-**Note:** if the solution is in [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) then the settings file is ignored.
+**Note:** if the solution is in [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) then the settings file is ignored. Connected Mode is not currently for JavaScript - see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770).
