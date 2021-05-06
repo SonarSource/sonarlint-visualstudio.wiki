@@ -39,7 +39,7 @@ By default SonarLint runs in standalone mode i.e. completely independently of So
 The SonarC# and SonarVB rules are implemented as [Roslyn VSIX analyzers](https://docs.microsoft.com/en-us/visualstudio/code-quality/install-roslyn-analyzers?view=vs-2019), and you can configure which rules are executed using the normal [ruleset](https://docs.microsoft.com/en-us/visualstudio/code-quality/use-roslyn-analyzers?view=vs-2019#rule-sets) mechanism in VS.
 
 #### Choosing which C/C++/JavaScript rules to run in Standalone mode
-See [Choosing which C/C++/JavaScript rules to run in Standalone mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Choosing-which-C-or-Cpp-or-JavaScript-rules-to-run-in-Standalone-mode).
+See [Choosing which C, C++ or JavaScript rules to run in Standalone mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Choosing-which-C,-Cpp-or-JavaScript-rules-to-run-in-Standalone-mode).
 
 ### Connected mode
 In connected mode, the solution is linked to a project in SonarQube/SonarCloud. See [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) for more information.
