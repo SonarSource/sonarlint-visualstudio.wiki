@@ -8,7 +8,7 @@ To disable a rule, select an instance of the rule in the Error List and click th
 
 You can view and change the current rule settings by clicking the "Edit rules settings" on the SonarLint `Tools`, `Options` page:
 
-[[images/SLVS_ToolsOptions_Edit_Rules_v4_13.png|alt=Edit rules settings button on the SonarLint Tools Option page.]]
+[[images/SLVS_ToolsOptions_Edit_Rules_v4_34.png|alt=Edit rules settings button on the SonarLint Tools Option page.]]
 
 When the rule settings are changed (either by using the `Disable SonarLint rule` command or by directly editing and saving the settings.json file), SonarLint will automatically re-analyse all open documents.
 
