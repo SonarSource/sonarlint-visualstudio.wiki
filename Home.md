@@ -1,6 +1,6 @@
 # SonarLint for Visual Studio
 
-SonarLint is an IDE extension that helps you detect and fix quality issues as you write code. Like a spell checker, SonarLint squiggles flaws so they can be fixed before committing code. You can get it directly from the VS Marketplace and it will then detect new bugs and quality issues as you code (for C#, VB.NET,JavaScript, and C++).
+SonarLint is an IDE extension that helps you detect and fix quality issues as you write code. Like a spell checker, SonarLint squiggles flaws so they can be fixed before committing code. You can get it directly from the VS Marketplace and it will then detect new bugs and quality issues as you code (for C#, VB.NET, JavaScript, C and C++).
 
 SonarLint is also available for VS Code, Eclipse and IntelliJ (the languages supported vary from IDE to IDE).
 
@@ -30,9 +30,7 @@ You will benefit from the following code analyzers: [SonarC#](https://redirect.s
 
 ## Requirements
 
-For C#, VB.NET and C/C++ the only thing you need to install is the VSIX.
-
-To enables support for JavaScript analysis, see [Support for Additional Languages](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Support-for-Additional-Languages)
+The only thing you need to install is the VSIX (in versions prior to v4.34, additional steps were required for some languages).
 
 ### Standalone mode
 By default SonarLint runs in standalone mode i.e. completely independently of SonarQube/SonarCloud.
@@ -40,17 +38,13 @@ By default SonarLint runs in standalone mode i.e. completely independently of So
 #### Choosing which C#/VB.NET rules to run in Standalone mode
 The SonarC# and SonarVB rules are implemented as [Roslyn VSIX analyzers](https://docs.microsoft.com/en-us/visualstudio/code-quality/install-roslyn-analyzers?view=vs-2019), and you can configure which rules are executed using the normal [ruleset](https://docs.microsoft.com/en-us/visualstudio/code-quality/use-roslyn-analyzers?view=vs-2019#rule-sets) mechanism in VS.
 
-#### Choosing which C/C++ rules to run in Standalone mode
-See [Choosing which C/C++ rules to run in Standalone mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Choosing-which-C-or-Cpp-rules-to-run-in-Standalone-mode).
-
-#### Choosing which JavaScript rules to run in Standalone mode
-It is not currently possible to configure which Javascript are run.
-
+#### Choosing which C/C++/JavaScript rules to run in Standalone mode
+See [Choosing which C/C++ rules to run in Standalone mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Choosing-which-C-or-Cpp-or-JavaScript-rules-to-run-in-Standalone-mode).
 
 ### Connected mode
 In connected mode, the solution is linked to a project in SonarQube/SonarCloud. See [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) for more information.
 
-Note: Connected mode is currently only supported for C#, VB.NET, and C++ projects.
+Note: Connected mode is currently only supported for C#, VB.NET, and C++ projects. Support for JavaScript will be added in the future - see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770).
 
 ### Rule severities
 The rule [severities](https://docs.microsoft.com/en-us/visualstudio/code-quality/use-roslyn-analyzers?view=vs-2019#rule-severity) defined by Visual Studio are different from the rule [severities](https://docs.sonarqube.org/latest/user-guide/issues/) defined by SonarQube/SonarCloud. The mapping from Sonar to VS severities is as follows:
@@ -85,6 +79,6 @@ Be aware that this forum is a community, so the standard pleasantries ("Hi", "Th
 
 ## License
 
-Copyright 2017-2019 SonarSource.
+Copyright 2017-2021 SonarSource.
 
 Licensed under the [GNU Lesser General Public License, Version 3.0](http://www.gnu.org/licenses/lgpl.txt)
