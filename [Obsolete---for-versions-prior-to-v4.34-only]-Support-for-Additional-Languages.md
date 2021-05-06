@@ -1,3 +1,6 @@
+# WARNING
+This page describes the behavior of SonarLint versions 4.34 or older. Javascript analysis is enabled by default version 4.34+.
+
 ## Overview
 Out of the box, SLVS will analyse C#, VB.NET and C/C++. Support for additional languages requires the download of another component, the SonarLint daemon. This simply requires clicking a button in the `Tools`, `Options`, `SonarLint` tab as described below.
 
