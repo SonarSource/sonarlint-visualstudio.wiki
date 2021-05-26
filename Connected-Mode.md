@@ -6,7 +6,7 @@ Note: connected mode does not push issues to the server. Rather, its purpose is 
 ## Supported project types
 The following Visual Studio project types are supported: C# (.csproj), VB.NET (.vbproj), and C++ (*.vxcproj).
 CMake projects are not supported.
-Supported for JavaScript will be added in the future (see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770)).
+Supported for JavaScript and TypeScript will be added in the future (see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770)).
 
 _Note: support for *.vcxproj files was added in v4.15._
 

@@ -1,5 +1,5 @@
 Starting with version 4.13, it is possible to configure which C/C++ rules are executed.
-Starting with version 4.34, it is possible to configure which JavaScript rules are executed (although it is not currently possible to change the default severity or configure the rule parameters).
+JavaScript rule configuration is available starting with version 4.34, and TypeScript rule configuration is available starting with version 4.35 (although it is not currently possible to change the default severity or configure the rule parameters).
 
 ## Disabling a rule
 To disable a rule, select an instance of the rule in the Error List and click the `Disable SonarLint rule` command on the context menu:
@@ -8,7 +8,7 @@ To disable a rule, select an instance of the rule in the Error List and click th
 
 You can view and change the current rule settings by clicking the "Edit rules settings" on the SonarLint `Tools`, `Options` page:
 
-[[images/SLVS_ToolsOptions_Edit_Rules_v4_34.png|alt=Edit rules settings button on the SonarLint Tools Option page.]]
+[[images/SLVS_ToolsOptions_Edit_Rules_v4_35.png|alt=Edit rules settings button on the SonarLint Tools Option page.]]
 
 When the rule settings are changed (either by using the `Disable SonarLint rule` command or by directly editing and saving the settings.json file), SonarLint will automatically re-analyse all open documents.
 
@@ -40,6 +40,10 @@ The format of the settings file is as follows:
     },
     "javascript:S1135": {
       "level": "Off"
+    },
+	"typescript:S1854": {
+      "level": "On",
+	  "severity": "Major"
     }
   }
 }

@@ -1,7 +1,7 @@
 ## Feature requirements
 * SonarLint version 4.26 or higher.
 
-Supported languages for in-IDE analysis: C, C++
+Supported languages for in-IDE analysis: C, C++, JavaScript, TypeScript
 
 Supported languages for [Hotspots](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Security-Hotspots-Investigation) and [Taint Vulnerabilities](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Security-Taint-Vulnerabilities-Investigation): C, C++, C#, VB.NET
 
