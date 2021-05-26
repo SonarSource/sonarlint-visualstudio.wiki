@@ -1,4 +1,5 @@
 Starting with version 4.13, it is possible to configure which C/C++ rules are executed.
+
 JavaScript rule configuration is available starting with version 4.34, and TypeScript rule configuration is available starting with version 4.35 (although it is not currently possible to change the default severity or configure the rule parameters).
 
 ## Disabling a rule
