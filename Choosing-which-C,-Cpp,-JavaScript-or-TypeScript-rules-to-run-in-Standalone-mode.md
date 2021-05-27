@@ -42,9 +42,8 @@ The format of the settings file is as follows:
     "javascript:S1135": {
       "level": "Off"
     },
-	"typescript:S1854": {
-      "level": "On",
-	  "severity": "Major"
+    "typescript:S1854": {
+      "level": "On"
     }
   }
 }
@@ -58,11 +57,12 @@ However, not all options are supported for all languages. See the table below fo
 | C | Supported | Supported | Supported |
 | C++ | Supported | Supported | Supported |
 | JavaScript | Supported | Not supported. See [#2399](https://github.com/SonarSource/sonarlint-visualstudio/issues/2399). | Not supported. See [#2400](https://github.com/SonarSource/sonarlint-visualstudio/issues/2400). |
+| TypeScript | Supported | Not supported. See [#2399](https://github.com/SonarSource/sonarlint-visualstudio/issues/2399). | Not supported. See [#2400](https://github.com/SonarSource/sonarlint-visualstudio/issues/2400). |
 
-The format of the rule key in the file is `[c|cpp|javascript]:[rule id]`. The full list of rules is available at https://rules.sonarsource.com/.
+The format of the rule key in the file is `[c|cpp|javascript|typescript]:[rule id]`. The full list of rules is available at https://rules.sonarsource.com/.
 
 Valid severity values are `Blocker`, `Critical`, `Major`, `Minor` and `Info`. Changing the severity of a rule only affects the label in the `Category` column in the Error List.
 
 If the settings file does not contain an entry for a rule then the default setting for the rule in the SonarWay Quality Profile will be used.
 
-**Note:** if the solution is in [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) then the settings file is ignored. Connected Mode is not currently for JavaScript - see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770).
+**Note:** if the solution is in [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) then the settings file is ignored. Connected Mode is not currently for JavaScript or TypeScript - see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770).
