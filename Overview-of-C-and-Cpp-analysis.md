@@ -7,9 +7,8 @@ _Note: this page describes the behaviour of SLVS v4.38+_
 SonarLint can analyse _.vcxproj_ projects that use the standard Visual Studio compilation tools.
 Projects that use third-party tools (such as Unity projects) are not supported.
 
-#### 2. CMake projects - PRE-RELEASE INFORMATION - will be supported in v4.38
-Visual Studio 2017 and later support opening CMake projects in the IDE (see the Microsoft documents for more information).
-https://docs.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-160
+#### 2. CMake projects - PRE-RELEASE INFORMATION for v4.38
+Visual Studio 2017 and later support opening CMake projects in the IDE (see the [Microsoft documents](https://docs.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-160) for more information).
 
 Starting with v4.38, SonarLint can analyse a subset of CMake project types that meet the following requirements:
 * Visual Studio is configured to use the Ninja generator (the default), and
