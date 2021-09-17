@@ -48,8 +48,8 @@ Using those values in VS2017 will allow SonarLint to correctly analyze files in 
 ## CMake - known limitations
 
 #### VS2017: workspaceHash and projectHash macros are not supported in VS2017
-VS2017 used a different hashing algorithm from VS2019, which is not supported. See issue #2632
-https://github.com/SonarSource/sonarlint-visualstudio/issues/2632
+VS2017 used a different hashing algorithm from VS2019, which is not supported. See issue [#2632](https://github.com/SonarSource/sonarlint-visualstudio/issues/2632).
+
 
 This means that SonarLint will not be able to analyse files if the `buildRoot` property uses either of these macros.
 
@@ -59,8 +59,7 @@ SonarLint will not process environment variable overrides in _CMakeSettings.json
 The SonarLint analysis results may be incorrect if the overridden environment variables affect the CMake compilation e.g. changing the paths that are searched for header files.
 
 #### CMake presets are not currently supported by SonarLint
-See XXX for more information about support for CMake presets in Visual Studio.
-https://devblogs.microsoft.com/cppblog/cmake-presets-integration-in-visual-studio-and-visual-studio-code/
+See the [Microsoft documentation](https://devblogs.microsoft.com/cppblog/cmake-presets-integration-in-visual-studio-and-visual-studio-code/) for more information about support for CMake presets in Visual Studio.
 
 
 
