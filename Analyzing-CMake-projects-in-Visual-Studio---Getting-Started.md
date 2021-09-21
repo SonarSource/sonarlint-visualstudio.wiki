@@ -1,8 +1,4 @@
-# NOTE: this page describes a new feature in the unreleased SLVS v4.38
-
-
-
-This page contains an overview of how to get started with analyzing CMake projects in VS2017 and VS2019, along with information about known issues.
+This page contains an overview of how to get started with analyzing CMake projects in VS2017 and VS2019, along with information about known issues. This feature is available starting with SLVS v4.38.
 
 If you need more help, please open a ticket in the [SonarLint - Get Help](https://community.sonarsource.com/c/help/sl/11) section of the community forum.
 
