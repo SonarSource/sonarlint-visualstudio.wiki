@@ -11,7 +11,7 @@ Starting with v4.38, SonarLint can analyse a subset of CMake project types that 
 * Visual Studio is configured to use the Ninja generator (the default), and
 * the _CMakeLists.txt_ file contains the following command: `set(CMAKE_EXPORT_COMPILE_COMMANDS ON)`.
 
-See the [Analyzing CMake projects in Visual Studio: Getting Started](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Getting-Started-with-analyzing-CMake-projects-in-Visual-Studio) for more information.
+See the [Getting Started with analyzing CMake projects in Visual Studio](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Getting-Started-with-analyzing-CMake-projects-in-Visual-Studio) for more information.
 
 ### Triggering analysis
 
