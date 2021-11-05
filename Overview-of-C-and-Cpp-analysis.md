@@ -8,6 +8,7 @@ Projects that use third-party tools (such as Unity projects) are not supported.
 Visual Studio 2017 and later support opening CMake projects in the IDE (see the [Microsoft documents](https://docs.microsoft.com/en-us/cpp/build/cmake-projects-in-visual-studio?view=msvc-160) for more information).
 
 Starting with v4.38, SonarLint can analyse a subset of CMake project types that meet the following requirements:
+* Visual Studio 2017 Update 3 or later is used
 * Visual Studio is configured to use the Ninja generator (the default), and
 * the _CMakeLists.txt_ file contains the following command: `set(CMAKE_EXPORT_COMPILE_COMMANDS ON)`.
 
