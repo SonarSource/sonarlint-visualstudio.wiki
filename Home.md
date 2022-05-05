@@ -12,7 +12,7 @@ For C# and VB.Net, new issues will be reported as you type. You do not have to s
 Note: by default, VS is configured to only run Roslyn analyzers on files that are currently open. You can choose to have the analysis run on the entire solution as described in the [Microsoft docs](https://docs.microsoft.com/en-us/visualstudio/code-quality/how-to-enable-and-disable-full-solution-analysis-for-managed-code?view=vs-2019), although this is obviously more processor-intensive.
 
 
-For C, C++, JavaScript and TypeScript, new issues will be reported when you save the file. Issues are highlighted in your code, and also listed in the 'Error List'.
+For C, C++, JavaScript and TypeScript, new issues will be reported when you open or save a file. Issues are highlighted in your code, and also listed in the 'Error List'.
 
 You can access the detailed rule description directly from the issue in the Error List, using the `Show Error help` option on the contextual menu.
 
@@ -25,6 +25,7 @@ Check the rules to see what SonarLint can do for you:
 - [JavaScript rules](https://rules.sonarsource.com/javascript)
 - [TypeScript rules](https://rules.sonarsource.com/typescript)
 - [C/C++ rules](https://rules.sonarsource.com/cpp)
+- [Secrets detection rules](https://rules.sonarsource.com/secrets)
 
 You will benefit from the following code analyzers: [SonarC#](https://redirect.sonarsource.com/plugins/csharp.html), [SonarVB](https://redirect.sonarsource.com/plugins/vbnet.html), [SonarCFamily for C/C++](https://redirect.sonarsource.com/plugins/cpp.html) and [SonarJS](https://redirect.sonarsource.com/plugins/javascript.html).
 
@@ -39,8 +40,8 @@ By default SonarLint runs in standalone mode i.e. completely independently of So
 #### Choosing which C#/VB.NET rules to run in Standalone mode
 The SonarC# and SonarVB rules are implemented as [Roslyn VSIX analyzers](https://docs.microsoft.com/en-us/visualstudio/code-quality/install-roslyn-analyzers?view=vs-2019), and you can configure which rules are executed using the normal [ruleset](https://docs.microsoft.com/en-us/visualstudio/code-quality/use-roslyn-analyzers?view=vs-2019#rule-sets) mechanism in VS.
 
-#### Choosing which C/C++/JavaScript/TypeScript rules to run in Standalone mode
-See [Choosing which C, C++, JavaScript or TypeScript rules to run in Standalone mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Choosing-which-C,-Cpp,-JavaScript-or-TypeScript-rules-to-run-in-Standalone-mode).
+#### Choosing which C/C++/JavaScript/TypeScript/Secrets detection rules to run in Standalone mode
+See [Choosing which C, C++, JavaScript, TypeScript or Secrets detection rules to run in Standalone mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Choosing-which-C,-Cpp,-JavaScript,-TypeScript-or-Secrets-detection-rules-to-run-in-Standalone-mode)
 
 ### Connected mode
 In connected mode, the solution is linked to a project in SonarQube/SonarCloud. See [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) for more information.
