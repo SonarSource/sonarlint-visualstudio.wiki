@@ -1,6 +1,9 @@
 ## Secrets detection
 
 Starting with [v6.4](https://github.com/SonarSource/sonarlint-visualstudio/releases/tag/v6.4.0.47562), SonarLint for Visual Studio will detect and report hard-coded cloud secrets as issues.
+
+[[images/Secrets/slvs_secrets_errorlist_v6_4.png|alt=Error list showing detected secrets]]
+
 All types of text files are analysed, irrespective of the type of content (code, configuration, documentation etc). 
 Analysis is triggered whenever a text file is opened or saved. 
 
