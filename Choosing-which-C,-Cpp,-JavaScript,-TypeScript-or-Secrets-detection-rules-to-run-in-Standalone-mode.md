@@ -1,6 +1,14 @@
-Starting with version 4.13, it is possible to configure which C/C++ rules are executed.
+In standalone mode, it is possible to enable or disable rules, configure rule parameters, and change the reported rule severity.
+However, not all options are supported for all languages. See the table below for more information:
 
-JavaScript rule configuration is available starting with version 4.34, and TypeScript rule configuration is available starting with version 4.35 (although it is not currently possible to change the default severity or configure the rule parameters).
+| Language | From version | Enable/disable | Change severity | Configure rule parameters |
+|-|-|-|-|-|
+| C | 4.13 | Supported | Supported | Supported |
+| C++ | 4.13 | Supported | Supported | Supported |
+| JavaScript | 4.35 | Supported | Not supported. See [#2399](https://github.com/SonarSource/sonarlint-visualstudio/issues/2399). | Not supported. See [#2400](https://github.com/SonarSource/sonarlint-visualstudio/issues/2400). |
+| TypeScript | 4.35 | Supported | Not supported. See [#2399](https://github.com/SonarSource/sonarlint-visualstudio/issues/2399). | Not supported. See [#2400](https://github.com/SonarSource/sonarlint-visualstudio/issues/2400). |
+| Secrets detection | 6.4 | Supported | Not Supported | Not applicable |
+
 
 ## Disabling a rule
 To disable a rule, select an instance of the rule in the Error List and click the `Disable SonarLint rule` command on the context menu:
@@ -49,15 +57,6 @@ The format of the settings file is as follows:
 }
 ```
 
-The settings file can be used to enable or disable rules, configure rule parameters, and change the reported rule severity.
-However, not all options are supported for all languages. See the table below for more information:
-
-| Language | Enable/disable | Change severity | Configure rule parameters |
-|-|-|-|-|
-| C | Supported | Supported | Supported |
-| C++ | Supported | Supported | Supported |
-| JavaScript | Supported | Not supported. See [#2399](https://github.com/SonarSource/sonarlint-visualstudio/issues/2399). | Not supported. See [#2400](https://github.com/SonarSource/sonarlint-visualstudio/issues/2400). |
-| TypeScript | Supported | Not supported. See [#2399](https://github.com/SonarSource/sonarlint-visualstudio/issues/2399). | Not supported. See [#2400](https://github.com/SonarSource/sonarlint-visualstudio/issues/2400). |
 
 The format of the rule key in the file is `[c|cpp|javascript|typescript]:[rule id]`. The full list of rules is available at https://rules.sonarsource.com/.
 
@@ -65,4 +64,4 @@ Valid severity values are `Blocker`, `Critical`, `Major`, `Minor` and `Info`. Ch
 
 If the settings file does not contain an entry for a rule then the default setting for the rule in the SonarWay Quality Profile will be used.
 
-**Note:** if the solution is in [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) then the settings file is ignored. Connected Mode is not currently for JavaScript or TypeScript - see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770).
+**Note:** if the solution is in [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) then the settings file is ignored. Connected Mode is not currently for JavaScript or TypeScript - see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770). It is also not available for Secrets detection rules, which are only run in the IDE and so cannot be configured on the server.
