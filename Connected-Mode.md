@@ -68,7 +68,7 @@ Note: there is a known issue in which suppressed issues can still be shown for C
 
 # Retrieving file exclusions from the server
 
-SonarLint will fetch file exclusions when a binding is made or updated and save to a file named `sonar.settings.json` under the `.sonarlint` folder. If a solution is in connected mode and opened, SonarLint will automatically check with the server wheter file exclusions are updated or not. And if the settings in server are different SonarLint will warn you about this discrepancy and ask you to update the binding. 
+SonarLint will fetch file exclusions when a binding is made or updated and save to a file named `sonar.settings.json` under the `.sonarlint` folder. When a bound solution is opened, SonarLint will automatically check whether the server settings have changed. And If the settings on the server have changed, SonarLint will warn you about this discrepancy and ask you to update the binding. 
 
 [[images/ConnectedMode/CM_OutOfDateConfig_v4_14.png|alt=Out of date binding configuration warning message]]
 
@@ -78,7 +78,7 @@ Alternatively, you can manually trigger an update from a context menu of the Son
 
 ## Known limitations
 
-* For now exclusions works only for C/C++. 
+* Supported Languages: C, C++ 
 * Patterns should start with "**/"
 * Multicriteria and Test exclusions are not supported. We only support `Global Source File Exclusions`, `Source File Exclusions` and `Source File Inclusions`
 
