@@ -66,6 +66,24 @@ Note: a suppressed issue might still appear in Visual Studio if the code is diff
 
 Note: there is a known issue in which suppressed issues can still be shown for C# and VB.Net. See [SLVS-1005](https://github.com/SonarSource/sonarlint-visualstudio/issues/1005) for more information.
 
+# Retrieving file exclusions from the server
+
+SonarLint will fetch file exclusions when a binding is made or updated and save to a file named `sonar.settings.json` under the `.sonarlint` folder. If a solution is in connected mode and opened, SonarLint will automatically check with the server wheter file exclusions are updated or not. And if the settings in server are different SonarLint will warn you about this discrepancy and ask you to update the binding. 
+
+[[images/ConnectedMode/CM_OutOfDateConfig_v4_14.png|alt=Out of date binding configuration warning message]]
+
+Alternatively, you can manually trigger an update from a context menu of the SonarQube tab in the Team Explorer window:
+
+[[images/ConnectedMode/CM_RefreshBinding_v4_14.png|alt=Connected mode update settings context menu]]
+
+## Known limitations
+
+* For now exclusions works only for C/C++. 
+* Patterns should start with "**/"
+* Multicriteria and Test exclusions are not supported. We only support `Global Source File Exclusions`, `Source File Exclusions` and `Source File Inclusions`
+
+[[images/ConnectedMode/CM_SupportedExclusionPatterns.png|Supported Exclusion Patterns]]
+
 # Updating the local configuration files
 The local Connected Mode configuration files can get out of step with settings on the SonarQube server/SonarCloud e.g. if the Quality Profile for the project is changed on the server.
 
