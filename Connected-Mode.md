@@ -4,11 +4,11 @@ You can connect SonarLint to SonarQube >= 6.7 or SonarCloud to benefit from the 
 Note: connected mode does not push or pull issues to or from the server. Rather, its purpose is to configure the IDE so that it uses the same settings as the server.
 
 ## Supported project types
-The following Visual Studio project types are supported: C# (.csproj), VB.NET (.vbproj), and C++ (*.vxcproj).
-CMake projects are not supported.
-Supported for JavaScript and TypeScript will be added in the future (see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770)).
-
-_Note: support for *.vcxproj files was added in v4.15._
+The following Visual Studio project types are supported:
+* C# (.csproj)
+* VB.NET (.vbproj)
+* C++ (*.vxcproj and CMake)
+* JavaScript and TypeScript (from SLVS v6.7)
 
 # Setting up connected mode
 #### Step (1) Open the Team Explorer Home tab and click on the SonarQube icon
