@@ -11,7 +11,7 @@ When a solution connected to SonarCloud or SonarQube is open in Visual Studio, S
 
 [[images/Taint/SLVS_TaintTab_v4_31.PNG|alt=Taint vulnerabilities tool window]]
 
-The tool window will appear automatically if your server has any taint vulnerabilities in your project. If you are not in connected mode, or if your server has no taint vulnerabilities, the window will not appear.
+The tool window will appear automatically if your server has any taint vulnerabilities in your project. If you are not in Connected Mode, or if your server has no taint vulnerabilities, the window will not appear.
 
 ### Taint Vulnerabilities list
 
