@@ -14,7 +14,7 @@ Note: by default, VS is configured to only run Roslyn analyzers on files that ar
 
 For C, C++, JavaScript and TypeScript, new issues will be reported when you open or save a file. Issues are highlighted in your code, and also listed in the 'Error List'.
 
-You can access the detailed rule description directly from the issue in the Error List, using the `Show Error help` option on the contextual menu.
+You can access the detailed rule description directly from the issue in the Error List, using the **Show Error help** option on the contextual menu.
 
 ## Rules
 
@@ -35,7 +35,7 @@ You will benefit from the following code analyzers: [SonarC#](https://redirect.s
 The only thing you need to install is the VSIX (in versions prior to v4.34, additional steps were required for some languages).
 
 ### Standalone mode
-By default SonarLint runs in standalone mode i.e. completely independently of SonarQube/SonarCloud.
+By default SonarLint runs in standalone mode i.e. completely independent of SonarQube/SonarCloud.
 
 #### Choosing which C#/VB.NET rules to run in Standalone mode
 The SonarC# and SonarVB rules are implemented as [Roslyn VSIX analyzers](https://docs.microsoft.com/en-us/visualstudio/code-quality/install-roslyn-analyzers?view=vs-2019), and you can configure which rules are executed using the normal [ruleset](https://docs.microsoft.com/en-us/visualstudio/code-quality/use-roslyn-analyzers?view=vs-2019#rule-sets) mechanism in VS.
@@ -44,7 +44,7 @@ The SonarC# and SonarVB rules are implemented as [Roslyn VSIX analyzers](https:/
 See [Choosing which C, C++, JavaScript, TypeScript or Secrets detection rules to run in Standalone mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Choosing-which-C,-Cpp,-JavaScript,-TypeScript-or-Secrets-detection-rules-to-run-in-Standalone-mode)
 
 ### Connected mode
-In connected mode, the solution is linked to a project in SonarQube/SonarCloud. See [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) for more information.
+In Connected Mode, the solution is linked to a project in SonarQube/SonarCloud. See [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) for more information.
 
 Note: Connected mode is currently only supported for C#, VB.NET, and C++ projects. Support for JavaScript and TypeScript will be added in the future - see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770).
 
@@ -61,7 +61,7 @@ The rule [severities](https://docs.microsoft.com/en-us/visualstudio/code-quality
 
 By default Sonar `Critical` and `Blocker` issues are not mapped to Visual Studio `Error` as this would cause IDE builds to fail.
 You can change that by enabling `Treat warnings as errors` in your project properties in Visual Studio.
-If you are using Connected Mode the rule severities defined the Quality Profile will be used.
+If you are using Connected Mode, the rule severities defined in the Quality Profile will be used.
 
 ## Contributions
 
