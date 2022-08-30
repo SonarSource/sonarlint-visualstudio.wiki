@@ -11,7 +11,7 @@ It will also check whether there is a Node.js installation as part of the curren
 
 If SonarLint cannot find a compatible Node.js version, it will show a notification in a gold bar like the following:
 
-TODO
+[[images/JsTs/SLVS_NoSupportedNodeJs_GoldBar_v6_8.png|alt=JavaScript TypeScript no supported Node version]]
 
 The Output Window will contain additional information about the Node.js versions that were located.
 
