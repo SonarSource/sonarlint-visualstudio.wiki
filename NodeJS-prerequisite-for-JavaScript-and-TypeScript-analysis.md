@@ -11,10 +11,11 @@ It will also check whether there is a Node.js installation as part of the curren
 
 If SonarLint cannot find a compatible Node.js version, it will show a notification in a gold bar like the following:
 
-[[images/JsTs/SLVS_NoSupportedNodeJs_GoldBar_v6_8.png|alt=JavaScript TypeScript no supported Node version]]
+[[images/JsTs/SLVS_NoSupportedNodeJs_GoldBar_v6_8.png|alt=JavaScript TypeScript no supported Node version gold bar screenshot]]
 
-The Output Window will contain additional information about the Node.js versions that were located.
+The Output Window will contain additional information about the Node.js versions that were located:
 
+[[images/JsTs/SLVS_NoSupportedNodeJs_OutputWindow_v6_8.png|alt=JavaScript TypeScript no supported Node version Output Window screenshot]]
 
 ## Manually specifying a custom location of Node.js installation
 You can also set the environment variable `SONAR_NODEJS_PATH` to specify a custom location. The value should be the full file path to the node executable  e.g. `c:\custom\node.exe`.
