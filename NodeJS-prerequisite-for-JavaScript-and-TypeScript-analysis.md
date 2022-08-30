@@ -23,4 +23,11 @@ The environment variable takes precedence over the automatic detection. You will
 ## Installing Node.js
 If the machine does not have a compatible version of Node.js, you can manually install one.
 Node.js versions can be downloaded from the official website [nodejs.org](https://nodejs.org/en/download/).
+Both the 32-bit and 64-bit versions are supported.
 The simplest installation method on Windows is to use the appropriate `.msi`.
+
+## Deprecation of older Node.js versions
+From time to time the Sonar JavaScript/TypeScript analyzer will increase the minimum required Node.js version as older versions go out of support.
+The dropping of support will be announced in advance in the Community Forum (e.g. [this post](https://community.sonarsource.com/t/drop-of-node-js-10-support-and-deprecation-of-node-js-12-support/59590) regarding the dropping of support for Node.js vs12).
+
+This page will be updated as the minimum required Node.js version changes.
