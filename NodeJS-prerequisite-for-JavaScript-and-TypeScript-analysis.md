@@ -2,8 +2,8 @@ Sonar’s JavaScript and TypeScript analyzers require specific Node.js versions 
 
 | SonarLint for Visual Studio Version | Minimal Required Node.js Version |
 |-|-|
-| v6.7 and earlier | Node.js v10 and higher, excluding Node.js v11 |
 | v6.8 | Node.js v12.22 and higher |
+| v6.7 and earlier | Node.js v10 and higher, excluding Node.js v11 |
 
 ## Auto-detection of compatible Node.js versions
 SonarLint for Visual will attempt to locate a compatible Node.js version on the machine by searching on the %PATH%.
