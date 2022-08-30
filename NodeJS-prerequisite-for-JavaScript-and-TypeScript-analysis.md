@@ -28,6 +28,6 @@ The simplest installation method on Windows is to use the appropriate `.msi`.
 
 ## Deprecation of older Node.js versions
 From time to time the Sonar JavaScript/TypeScript analyzer will increase the minimum required Node.js version as older versions go out of support.
-The dropping of support will be announced in advance in the Community Forum (e.g. [this post](https://community.sonarsource.com/t/drop-of-node-js-10-support-and-deprecation-of-node-js-12-support/59590) regarding the dropping of support for Node.js vs12).
+The dropping of support will be announced in advance in the Community Forum (e.g. [this post](https://community.sonarsource.com/t/drop-of-node-js-10-support-and-deprecation-of-node-js-12-support/59590) regarding the deprecation of Node.js v12 and dropping of support for Node.js vs10).
 
 This page will be updated as the minimum required Node.js version changes.
