@@ -7,7 +7,7 @@ Note: Connected Mode does not push or pull issues to or from the server. Rather,
 The following languages and Visual Studio project types are supported:
 * C# (.csproj)
 * VB.NET (.vbproj)
-* C++ (*.vxcproj and CMake)
+* C++ (*.vxcproj and CMake) (requires SonarCloud, or SonarQube v7.6 or higher)
 * JavaScript and TypeScript in MSBuild projects or folder workspaces (from SLVS v6.7)
 
 # Setting up connected mode
