@@ -43,10 +43,8 @@ The SonarC# and SonarVB rules are implemented as [Roslyn VSIX analyzers](https:/
 #### Choosing which C/C++/JavaScript/TypeScript/Secrets detection rules to run in Standalone mode
 See [Choosing which C, C++, JavaScript, TypeScript or Secrets detection rules to run in Standalone mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Choosing-which-C,-Cpp,-JavaScript,-TypeScript-or-Secrets-detection-rules-to-run-in-Standalone-mode)
 
-### Connected mode
-In Connected Mode, the solution is linked to a project in SonarQube/SonarCloud. See [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) for more information.
-
-Note: Connected mode is currently only supported for C#, VB.NET, and C++ projects. Support for JavaScript and TypeScript will be added in the future - see [#770](https://github.com/SonarSource/sonarlint-visualstudio/issues/770).
+### Connected Mode
+In Connected Mode, the solution is linked to a project in SonarQube/SonarCloud. See [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) for more information. Connected Mode is supported for all currently supported languages.
 
 ### Rule severities
 The rule [severities](https://docs.microsoft.com/en-us/visualstudio/code-quality/use-roslyn-analyzers?view=vs-2019#rule-severity) defined by Visual Studio are different from the rule [severities](https://docs.sonarqube.org/latest/user-guide/issues/) defined by SonarQube/SonarCloud. The mapping from Sonar to VS severities is as follows:
