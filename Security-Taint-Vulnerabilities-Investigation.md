@@ -45,4 +45,4 @@ Since taint vulnerabilities are fetched from your configured server, it is possi
 
 If you manually close the tool window, it will no longer appear and disappear automatically when a solution is opened. You can show the window again by clicking on Extensions → SonarLint → Connected Mode →  View Taint Vulnerabilities:
 
-[[images/SLVS_ConnectedModeMenu.PNG|alt=Taint vulnerabilities tool window command]]
+[[images/SLVS_ConnectedModeMenu.png|alt=Taint vulnerabilities tool window command]]
