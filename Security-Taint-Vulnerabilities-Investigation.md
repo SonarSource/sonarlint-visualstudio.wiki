@@ -33,7 +33,7 @@ You can investigate a vulnerability by using a double-click or the Enter key. Th
 
 [[images/Taint/SLVS_TaintSecondaryLocations_v4_31.PNG|alt=Taint Vulnerabilities Flow]]
 
-**Note**: if you do not see the Issue Visualization panel, click on View → Other Windows →  SonarLint Issue Visualization. See [SonarLint Issue Visualization](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Visualizing-issues-with-secondary-locations) for more information.
+**Note**: if you do not see the Issue Visualization panel, click on Extensions → SonarLint →  SonarLint Issue Visualization. See [SonarLint Issue Visualization](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Visualizing-issues-with-secondary-locations) for more information.
 
 #### Non-navigable code locations
 
@@ -43,6 +43,6 @@ Since taint vulnerabilities are fetched from your configured server, it is possi
 
 #### Manually re-opening SonarLint Taint Vulnerabilities tool window
 
-If you manually close the tool window, it will no longer appear and disappear automatically when a solution is opened. You can show the window again by clicking on View → Other Windows →  SonarLint Taint Vulnerabilities:
+If you manually close the tool window, it will no longer appear and disappear automatically when a solution is opened. You can show the window again by clicking on Extensions → SonarLint → Connected Mode →  View Taint Vulnerabilities:
 
-[[images/Taint/SLVS_TaintCommand_v4_31.PNG|alt=Taint vulnerabilities tool window command]]
+[[images/Taint/SLVS_ConnectedModeMenu.PNG|alt=Taint vulnerabilities tool window command]]

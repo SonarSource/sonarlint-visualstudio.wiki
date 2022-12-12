@@ -13,9 +13,9 @@ However, not all options are supported for all languages. See the table below fo
 ## Disabling a rule
 To disable a rule, select an instance of the rule in the Error List and click the `Disable SonarLint rule` command on the context menu:
 
-[[images/SLVS_ErrorList_DisableCFamily_v4_13.png|alt=Disable SonarLint rule menu command]]
+[[images/SLVS_ErrorList_DisableCFamily_v5.png|alt=Disable SonarLint rule menu command]]
 
-You can view and change the current rule settings by clicking the "Edit rules settings" on the SonarLint `Tools`, `Options` page:
+You can view and change the current rule settings by clicking the "Edit rules settings" on the SonarLint `Tools → Options` page or use the shortcut `Extensions → SonarLint → Options`:
 
 [[images/SLVS_ToolsOptions_Edit_Rules_v4_35.png|alt=Edit rules settings button on the SonarLint Tools Option page.]]
 

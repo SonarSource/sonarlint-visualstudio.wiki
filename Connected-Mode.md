@@ -11,8 +11,9 @@ The following languages and Visual Studio project types are supported:
 * JavaScript and TypeScript in MSBuild projects or folder workspaces (from SLVS v6.7)
 
 # Setting up connected mode
-#### Step (1) Open the Team Explorer Home tab and click on the SonarQube icon
+#### Step (1) Open the Team Explorer Home tab and click on the SonarQube icon or use the SonarLint → Connected mode → Bind to SonarQube or SonarCloud
 
+[[images/SonarLint_ConnectedModeMenu.png|alt=SonarLint menu ConnectedMode shortcut]]
 [[images/ConnectedMode/CM_TeamExplorerHomePage_v4_14.png|alt=Team Explorer home page showing SonarQube icon]]
 
 This will display the SonarQube Connections tab:
