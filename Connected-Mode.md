@@ -13,7 +13,7 @@ The following languages and Visual Studio project types are supported:
 # Setting up connected mode
 #### Step (1) Click on Extensions → SonarLint → Connected mode → Bind to SonarQube or SonarCloud to open the "SonarQube Connections tab"
 
-[[images/SLVS_ConnectedModeMenu.png|alt=SonarLint menu ConnectedMode shortcut]]
+[[images/ConnectedMode/CM_Bind.png|alt=SonarLint menu ConnectedMode shortcut]]
 
 This will display the SonarQube Connections tab:
 
