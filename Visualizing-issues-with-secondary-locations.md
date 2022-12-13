@@ -20,18 +20,18 @@ By default, the tool window will only be visible in the following cases:
 * When a Taint Vulnerability is selected in the [Taint list](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Security-Taint-Vulnerabilities-Investigation).
 * When a Hotspot containing secondary locations is selected in the [Hotspots list](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Security-Hotspots-Investigation).
 * When an issue with secondary locations is selected in the Error List i.e. the window will automatically appear and disappear as the Error List selection changes.
-* When lightbulb suggested action "SonarLint: show issue visualization" is invoked. The suggested action will appear when hovering over an issue with secondary locations in the Editor as shown in the following screenshot:
+* When lightbulb suggested action "SonarLint: Show Issue Visualization" is invoked. The suggested action will appear when hovering over an issue with secondary locations in the Editor as shown in the following screenshot:
 
-[[images/SecondaryLocations/SecondaryLoc_lightbulb_v4_26.png|alt=Issue Visualization lightbulb screenshot]]
+[[images/SecondaryLocations/SecondaryLoc_lightbulb.png|alt=Issue Visualization lightbulb screenshot]]
 
 #### Manually re-opening SonarLint Issue Visualization tool window
 
 If you manually close the tool window it will no longer appear and disappear automatically. You can show the window again using one of three menu commands:
-* The menu command View, Other Windows, SonarLint Issue Visualization, which is always visible
-* The lightbulb suggested action SonarLint: show issue visualization when hovering over an issue in the Editor (see screenshot above)
+* The menu command `Extensions → Sonar Lint → Show Issue Visualization`, which is always visible
+* The lightbulb suggested action "SonarLint: Show Issue Visualization" when hovering over an issue in the Editor (see screenshot above)
 * The Show SonarLint Issue Visualization command on the Error List context menu, which is available for issues with secondary locations as shown in the following screenshot:
 
-[[images/SecondaryLocations/SecondaryLoc_errorlist_contextmenu_v4_26.png|alt=Issue Visualization Error List context menu screenshot]]
+[[images/SecondaryLocations/SecondaryLoc_errorlist_contextmenu.png|alt=Issue Visualization Error List context menu screenshot]]
 
 
 ### Navigating between secondary locations

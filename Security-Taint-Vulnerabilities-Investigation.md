@@ -33,7 +33,7 @@ You can investigate a vulnerability by using a double-click or the Enter key. Th
 
 [[images/Taint/SLVS_TaintSecondaryLocations_v4_31.PNG|alt=Taint Vulnerabilities Flow]]
 
-**Note**: if you do not see the Issue Visualization panel, click on Extensions → SonarLint →  SonarLint Issue Visualization. See [SonarLint Issue Visualization](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Visualizing-issues-with-secondary-locations) for more information.
+**Note**: if you do not see the Issue Visualization panel, click on Extensions → SonarLint →  Show Issue Visualization. See [SonarLint Issue Visualization](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Visualizing-issues-with-secondary-locations) for more information.
 
 #### Non-navigable code locations
 
