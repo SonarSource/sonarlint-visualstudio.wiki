@@ -79,6 +79,6 @@ Be aware that this forum is a community, so the standard pleasantries ("Hi", "Th
 
 ## License
 
-Copyright 2017-2021 SonarSource.
+Copyright 2017-2023 SonarSource.
 
 Licensed under the [GNU Lesser General Public License, Version 3.0](http://www.gnu.org/licenses/lgpl.txt)
