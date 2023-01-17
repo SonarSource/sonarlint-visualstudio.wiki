@@ -10,6 +10,13 @@ The following languages and Visual Studio project types are supported:
 * C++ (*.vxcproj and CMake) (requires SonarCloud, or SonarQube v7.6 or higher)
 * JavaScript and TypeScript in MSBuild projects or folder workspaces (from SLVS v6.7)
 
+## Branch awareness
+
+SonarLint’s branch awareness attempts to find the best matching branch from the server to align your code with the most recent analysis and works automatically when running in Connected Mode. SonarLint for Visual Studio only supports git and the git branch name with regard to branch matching. If the SonarLint’s branch awareness algorithm fails to detect a best match, taint vulnerabilities and issue suppressions will be pulled from the main branch by default.
+
+It is important that we know on which branch the user is at that moment in order to sync the active file with the server when using Connected Mode. When binding your project to the server, SonarLint finds the closest branch to suppress issues (for example, issues marked as “won’t fix”) as defined by the server. 
+
+
 # Setting up connected mode
 #### Step (1) Click on Extensions → SonarLint → Connected mode → Bind to SonarQube or SonarCloud to open the "SonarQube Connections tab"
 
