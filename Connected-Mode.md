@@ -54,7 +54,7 @@ To find the organization key for a third-party organization, browse to the proje
 
 #### Step (5) Select the Sonar project to bind to
 The final step is to select the Sonar project you want to bind the solution to.
-Select a project with a double-click or a right-click, and select **Bind** from the context menu:
+Select a project with a double-click or a right-click, and choose **Bind** from the context menu:
 
 [[images/ConnectedMode/CM_ProjectSelection_v4_14.png|alt=SonarQube project selection list]]
 
@@ -87,7 +87,7 @@ Alternatively, you can manually trigger an update from a context menu of the Son
 
 * Supported Languages: C, C++ 
 * Patterns should start with "**/"
-* Multicriteria and Test exclusions are not supported. We only support **Global Source File Exclusions**, **Source File Exclusions** and **Source File Inclusions**.
+* Multicriteria and Test exclusions are not supported. SonarLint for Visual Studio only supports **Global Source File Exclusions**, **Source File Exclusions**, and **Source File Inclusions** when setting the [analysis scope](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/).
 
 [[images/ConnectedMode/CM_SupportedExclusionPatterns.png|Supported Exclusion Patterns]]
 
