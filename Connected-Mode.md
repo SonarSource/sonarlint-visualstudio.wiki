@@ -3,118 +3,126 @@ You can connect SonarLint to SonarQube >= 6.7 or SonarCloud to benefit from the 
 
 Note: Connected Mode does not push or pull issues to or from the server. Rather, its purpose is to configure the IDE so that it uses the same settings as the server.
 
-## Supported languages/project types
-The following languages and Visual Studio project types are supported:
-* C# (.csproj)
-* VB.NET (.vbproj)
-* C++ (*.vxcproj and CMake) (requires SonarCloud, or SonarQube v7.6 or higher)
-* JavaScript and TypeScript in MSBuild projects or folder workspaces (from SLVS v6.7)
+## Prerequisites and supported languages
+
+Having a SonarQube 8.9+ project or a SonarCloud project is required to run SonarLint for Visual Studio in Connected Mode. The following languages and Visual Studio project types are supported:
+
+* C# (.csproj).
+* VB.NET (.vbproj).
+* C++ (*.vxcproj and CMake).
+* JavaScript and TypeScript in MSBuild projects or folder workspaces (from SLVS v6.7).
 
 ## Branch awareness
 
-SonarLint’s branch awareness attempts to find the best matching branch from the server to align your code with the most recent analysis and works automatically when running in Connected Mode. SonarLint for Visual Studio only supports git and the git branch name with regard to branch matching. If the SonarLint’s branch awareness algorithm fails to detect a best match, taint vulnerabilities and issue suppressions will be pulled from the main branch by default.
+SonarLint’s branch awareness attempts to find the best matching branch from the server to align your code with the most recent analysis and works automatically when running in Connected Mode. 
 
-It is important that we know on which branch the user is at that moment in order to sync the active file with the server when using Connected Mode. When binding your project to the server, SonarLint finds the closest branch to suppress issues (for example, issues marked as “won’t fix”) as defined by the server. 
+SonarLint will automatically detect when the local git branch changes; and it will recalculate the closest Sonar branch in the background to know which taint issues and suppressions to fetch from the server (for example, issues marked as “safe” or “won’t fix” in SonarQube).
+
+SonarLint for Visual Studio only supports git and the git branch name with regard to branch matching. If the SonarLint’s branch awareness algorithm fails to detect a best match, taint vulnerabilities and issue suppressions will be pulled from the Sonar main branch by default.
 
 
-# Setting up connected mode
-#### Step (1) Click on Extensions → SonarLint → Connected mode → Bind to SonarQube or SonarCloud to open the "SonarQube Connections tab"
+# Connection Setup
+#### Step 1 
+In Visual Studio, go to **Extensions** > **SonarLint** > **Connected mode** and select **Bind to SonarQube or SonarCloud…**, this will open the **SonarQube Connections** tab.
 
-[[images/ConnectedMode/CM_Bind.png|alt=SonarLint menu ConnectedMode shortcut]]
+*IMAGE [[images/ConnectedMode/CM_Bind.png|alt=SonarLint menu ConnectedMode shortcut]]
 
-This will display the SonarQube Connections tab:
+{% include note.html content= "Although the tab reads SonarQube, it is used for connecting to both SonarQube and SonarCloud." %}
 
-[[images/ConnectedMode/CM_SonarQubeTeamExplorerTab_v4_14.png|alt=SonarQube Connections tab]]
+#### Step 2 
+Click **Connect…** to open the connection dialog box.
 
-#### Step (2) Click on _Connect..._ to display the connection dialogue:
+The **Connect to a SonarQube server** dialog box tab is used for connecting to both SonarQube and SonarCloud.
 
-[[images/ConnectedMode/CM_ConnectionDialogue_v4_14.png|alt=SonarQube connection dialogue]]
+#### Step 3 
+In the **SonarQube Server** field:
+* If you’re connecting to SonarQube: enter your SonarQube server address.
+* If you’re connecting to SonarCloud: enter your SonarCloud server URL that starts with `https://sonarcloud.io`
 
-The SonarQube tab is used for connecting to both SonarQube and SonarCloud. To connect to SonarCloud you should enter `https://sonarcloud.io` as the SonarQube server URL.
+*IMAGE
 
-#### Step (3) Select the server and enter your credentials
-You can connect using either a **User Token**, or a **Username** and **Password**. We strongly recommend using User Tokens.
-The documentation on creating User Tokens is found here for 
-[SonarQube](https://docs.sonarqube.org/latest/user-guide/user-token/) or [SonarCloud](https://sonarcloud.io/documentation/user-guide/user-token/).
+#### Step 4 
+In the **Username/Token** field, enter a [SonarQube](https://docs.sonarqube.org/latest/user-guide/user-account/generating-and-using-tokens/) or [SonarCloud](https://docs.sonarcloud.io/advanced-setup/user-accounts/#user-tokens) user token and leave the **Password** field blank
 
-When using a User Token, enter the token in the **Username/Token** field (in SLVS) and leave the **Password** field blank.
+#### Step 5
+Click **Connect** to set up the connection.
 
-#### Step (4) Select the Organization (SonarCloud only)
-If you are connecting to SonarCloud, you will also be prompted to choose which of your organizations the project belongs to:
+#### Step 6
+(for SonarCloud only) Select the organization you want to bind to and click OK. To bind to a third-party organization that is not on the list, go to Other organizations and enter the [organization key](https://docs.sonarcloud.io/appendices/project-information/).
 
-[[images/ConnectedMode/CM_OrgDialogue_v4_14.png|alt=SonarCloud Organization selection dialogue]]
+The SonarQube tab now displays your projects; you will also see your organization if you are connected to SonarCloud.
 
-You can also connect to public third-party organizations by entering the organization key in the **Other Organizations** tab:
+*IMAGE
 
-[[images/ConnectedMode/CM_Org_OtherOrgs_v4_14.png|alt=Other organizations tab]]
+# Extended Rule descriptions
+From v6.14 and newer, Extended rule descriptions written in SonarQube or SonarCloud are available in the **Sonar Rule Help** view container. Because they are written SonarQube or SonarCloud, you must be viewing your project while in Connected Mode.
 
-To find the organization key for a third-party organization, browse to the project you want to bind to on [SonarCloud](https://sonarcloud.io/projects). The organization key is displayed on the project page:
+* You can extend rule descriptions in SonarQube and SonarCloud to let users know how your organization uses a particular rule or give more insight into a rule.
+* Note that the extension will be available to non-admin users as a normal part of the rule details.
 
-[[images/ConnectedMode/CM_ExampleOrgKeyOnSonarCloud.png|alt=Example project page on SonarCloud]]
+In your SonarQube or SonarCloud instance, go to the Rule you want to edit in the **Rules** tab, then click the **Extend Description** button to open a field box that will accept your Markdown-formatted text. What you add to the rule from your SonarQube or SonarCloud server will be seen in user’s instance of Visual Studio.
+*IMAGE
 
-#### Step (5) Select the Sonar project to bind to
-The final step is to select the Sonar project you want to bind the solution to.
-Select a project with a double-click or a right-click, and choose **Bind** from the context menu:
+# Project binding
+When you bind a project, SonarLint uses the Quality Profile defined on the server to decide which rules to run locally, and which rule parameters to use. When you mark a particular issue as “safe” or “won’t fix” on the server, the corresponding issue will be ignored in the IDE. Check the [SonarQube](https://docs.sonarqube.org/latest/instance-administration/quality-profiles/) or [SonarCloud](https://docs.sonarcloud.io/standards/managing-quality-profiles/) documentation for details about managing your quality profile. 
 
-[[images/ConnectedMode/CM_ProjectSelection_v4_14.png|alt=SonarQube project selection list]]
+To bind a project, go to the **Team Explorer** > *Your SonarQube instance* and double-click the project you want to bind; alternatively, you can right-click on your project and select **Bind**.
 
-SonarLint will then fetch the required settings from the server and create local configuration files.
+*IMAGE
+
+SonarLint then fetches the required settings from the server and creates local configuration files.
+
+## Synchronizing with the server
+The local Connected Mode configuration files can sometimes get out of step with settings on the SonarQube or SonarCloud servers for example, when a quality profile for the project is changed (on the server).
+
+When you open a bound solution in Visual Studio, SonarLint automatically checks if the server configuration has changed. If that’s the case, SonarLint will prompt you to update the local configuration.
+
+*IMAGE
+
+# Updating a binding
+In most cases, there should be no need to trigger a manual update on your Connected Mode binding to sync suppressed issues. However, changes made to the quality profile on the server will affect local files on your disc and those files might be under source control. Therefore, to sync changes from your quality profile, the Connected Mode binding must be updated from time to time. 
+
+To manually trigger an update to your Connected Mode binding, go **Team Explorer** > **SonarQube**, right-click the project whose binding you want to update, and click **Update**:
+
+*IMAGE
+
+
+The following cases require a binding update to keep the SonarLint configuration in sync with SonarQube or SonarCloud. 
+
 
 # Retrieving suppressed issues from the server
-SonarLint will automatically fetch suppressed issues when the bound solution is opened in Visual Studio, and will periodically check for changes every 10 minutes.
+As mentioned above, it is rare that you will need to manually retrieve suppressed issues from the server because SonarLint automatically fetches them when the bound solution is opened. From v6.14, SonarLint supports near-real-time sync of suppressed issues; note that previous releases periodically check for updates every 10 minutes, when a bound solution is opened, or the git branch changes in the IDE.
 
-You can manually trigger a fetch by selecting **Update** in the context menu of the SonarQube tab in the Team Explorer window:
-
-[[images/ConnectedMode/CM_RefreshBinding_v4_14.png|alt=Connected mode update settings context menu]]
-
-The suppressions will be applied next time an analysis is triggered.
-
-Note: a suppressed issue might still appear in Visual Studio if the code is different from when it was analyzed on SonarQube/SonarCloud. 
-
-Note: there is a known issue in which suppressed issues can still be shown for C# and VB.Net. See [SLVS-1005](https://github.com/SonarSource/sonarlint-visualstudio/issues/1005) for more information.
+Issue suppressions are reapplied automatically. 
 
 # Retrieving file exclusions from the server
 
-SonarLint will fetch file exclusions when a binding is made or updated and save to a file named `sonar.settings.json` under the `.sonarlint` folder. When a bound solution is opened, SonarLint will automatically check whether the server settings have changed. If the settings on the server have changed, SonarLint will warn you about this discrepancy and will ask you to update the binding. 
+SonarLint fetches file exclusions when you bind a project or update a binding, and saves them to a file named `sonar.settings.json` in the local `.sonarlint` folder. For more information about how this is handled by the server, check the [SonarQube](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/) or [SonarCloud](https://docs.sonarcloud.io/advanced-setup/analysis-scope/) documentation about setting your analysis scope.
 
-[[images/ConnectedMode/CM_OutOfDateConfig_v4_14.png|alt=Out of date binding configuration warning message]]
+You must **Update** your binding to refresh the `sonar.setting.json` file with exclusions defined in the server UI.
 
-Alternatively, you can manually trigger an update from a context menu of the SonarQube tab in the Team Explorer window:
+Known limitations for file exclusions:
 
-[[images/ConnectedMode/CM_RefreshBinding_v4_14.png|alt=Connected mode update settings context menu]]
-
-## Known limitations
-
-* Supported Languages: C, C++ 
+* Supported Languages: C, C++, JavaScript, TypeScript, and Secrets.
 * Patterns should start with "**/"
-* Multicriteria and Test exclusions are not supported. SonarLint for Visual Studio only supports **Global Source File Exclusions**, **Source File Exclusions**, and **Source File Inclusions** when setting the [analysis scope](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/).
+* Multicriteria and Test exclusions are not supported. SonarLint for Visual Studio only supports Global Source File Exclusions, Source File Exclusions, and Source File Inclusions when setting the analysis scope. See the pages about file inclusion and exclusion on [SonarQube](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/#file-exclusion-and-inclusion) and [Sonarcloud](https://docs.sonarcloud.io/advanced-setup/analysis-scope/#file-exclusion-and-inclusion) in their documentation.
 
-[[images/ConnectedMode/CM_SupportedExclusionPatterns.png|Supported Exclusion Patterns]]
+## Unbinding a project
+It is not possible to unbind a project from the Visual Studio UI. See these instructions to remove a solution from Connected Mode:
 
-# Updating the local configuration files
-The local Connected Mode configuration files can get out of step with settings on the SonarQube|SonarCloud servers—for example, the Quality Profile for the project is changed on the server.
-
-SonarLint will automatically check whether the server configuration has changed whenever the bound solution is opened in Visual Studio, and will ask you whether you want to update the local configuration to match:
-
-[[images/ConnectedMode/CM_OutOfDateConfig_v4_14.png|alt=Out of date project configuration warning message]]
-
-Alternatively, you can manually trigger an update from a context menu of the SonarQube tab in the Team Explorer window:
-
-[[images/ConnectedMode/CM_RefreshBinding_v4_14.png|alt=Connected mode update settings context menu]]
-
-# Removing a solution from Connected Mode
-There is not an "unbind" command to disconnect a solution from SonarQube/SonarCloud. Instead, simply delete the `.sonarlint` folder and its contents.
-
+* For all languages except C# and VB: delete the .sonarlint folder that is located at the solution level.
+* For C# and VB projects: additional steps are required. Since these languages use Visual Studio’s ruleset mechanism, binding a project modifies the project files, so you’ll need to remove the lines added when you bound the project. See [the special configuration details here](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode-configuration-for--C%23-and-Visual-Basic-projects).
 
 # Legacy connected mode
-Prior to version 4.0 (released May 2018), Connected Mode behaved slightly differently:
-* the appropriate NuGet package for the `SonarAnalyzer.CSharp`/`SonarAnalyzer.VisualBasic` analyzers were added to each project
-* the Connected Mode settings were saved in a solution-level folder called `SonarQube` in a file called `SolutionBinding.sqconfig`.
+Before SonarLint for Visual Studio (SLVS) version 4.0 (released in May 2018), Connected Mode behaved a bit differently:
+* The appropriate NuGet package for the `SonarAnalyzer.CSharp/SonarAnalyzer.VisualBasic` analyzers were added to each project.
+* The Connected Mode settings were saved in a solution-level folder called SonarQube in a file called `SolutionBinding.sqconfig`.
 
-In subsequent versions of SonarLint:
-* the analyzer NuGet packages are no longer installed in any project
-* the settings are saved in a solution-level folder called `.sonarlint` in a file called `[solution name].slconfig`
+In SLVS 4.0 and later:
+* The analyzer NuGet packages are no longer installed in any project
+* The settings are saved in a solution-level folder called `.sonarlint` in a file called `[solution name].slconfig`. 
 
-# Differences between issues reported in the IDE vs issues reported in SonarQube/SonarCloud
+# Known issues 
+The goal is to have the same issues reported in the IDE as are reported on the server. However, there are a number of reasons why a set of issues can be different: some technical, some bugs, or some work that just hasn't been done yet.
 
-The goal is to have the same issues reported in the IDE as are reported to the server during an analysis run. However, there are a number of reasons why a set of issues can be different: some technical, some bugs, or some work that just hasn't been done yet. See ticket [#1336](https://github.com/SonarSource/sonarlint-visualstudio/issues/1336) for a summary of the known issues and their current status.
+See ticket [#1336](https://github.com/SonarSource/sonarlint-visualstudio/issues/1336) for a summary of the known issues and their current status.
