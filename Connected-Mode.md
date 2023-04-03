@@ -27,7 +27,7 @@ In Visual Studio, go to **Extensions** > **SonarLint** > **Connected mode** and 
 
 [[images/ConnectedMode/CM_ConnectionSetup_v6_14.png|Connection Setup]]
 
-{% include note.html content= "Although the tab reads SonarQube, it is used for connecting to both SonarQube and SonarCloud." %}
+**NOTE**: Although the tab reads SonarQube, it is used for connecting to both SonarQube and SonarCloud.
 
 #### Step 2 
 Click **Connect…** to open the connection dialog box.
@@ -96,7 +96,7 @@ As mentioned above, it is rare that you will need to manually retrieve suppresse
 
 Issue suppressions are reapplied automatically. 
 
-{% include note.html content= "A suppressed issue might still appear in Visual Studio if the code is different from when it was analyzed on SonarQube/SonarCloud." %}
+**NOTE**: A suppressed issue might still appear in Visual Studio if the code is different from when it was analyzed on SonarQube/SonarCloud.
 
 # Retrieving file exclusions from the server
 
