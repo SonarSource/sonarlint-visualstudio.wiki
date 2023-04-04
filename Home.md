@@ -41,8 +41,8 @@ In versions prior to v4.34, additional steps were required for some languages; s
 SonarLint is available as [an extension for Visual Studio](https://learn.microsoft.com/en-us/visualstudio/ide/finding-and-using-visual-studio-extensions?view=vs-2022). 
 
 To install SonarLint from within Visual Studio:
-From Visual Studio, go to **Extensions** > **Manage Extensions** and search **SonarLint for Visual Studio**. 
-Select **SonarLint for Visual Studio** and click **Download**.
+1. From Visual Studio, go to **Extensions** > **Manage Extensions** and search **SonarLint for Visual Studio**. 
+2. Select **SonarLint for Visual Studio** and click **Download**.
 
 The extension will be installed after all instances of Visual Studio have been closed.
 
@@ -68,10 +68,10 @@ The SonarC# and SonarVB rules are implemented as [Roslyn VSIX analyzers](https:/
 #### Choosing which C/C++/JavaScript/TypeScript/Secrets detection rules to run in Standalone mode
 See [Choosing which C, C++, JavaScript, TypeScript or Secrets detection rules to run in Standalone mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Choosing-which-C,-Cpp,-JavaScript,-TypeScript-or-Secrets-detection-rules-to-run-in-Standalone-mode)
 
-### Connected Mode
+## Connected Mode
 In Connected Mode, the solution is linked to a project in SonarQube/SonarCloud. See [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) for more information. Connected Mode is supported for all currently supported languages.
 
-### Rule severities
+## Rule severities
 The rule [severities](https://docs.microsoft.com/en-us/visualstudio/code-quality/use-roslyn-analyzers?view=vs-2019#rule-severity) defined by Visual Studio are different from the rule [severities](https://docs.sonarqube.org/latest/user-guide/issues/) defined by SonarQube/SonarCloud. The mapping from Sonar to VS severities is as follows:
 
 | SonarQube/SonarCloud | Visual Studio |
