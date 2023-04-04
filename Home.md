@@ -32,7 +32,32 @@ You will benefit from the following code analyzers: [SonarC#](https://redirect.s
 
 ## Requirements
 
-The only thing you need to install is the VSIX (in versions prior to v4.34, additional steps were required for some languages).
+SonarLint for Visual Studio (SLVS) is available for Visual Studio version 2019.3+ and 2022; SLVS is available for Visual Studio 2017 but is no longer supported. The only thing you need to install is the VSIX which is available on the [Visual Studio Marketplace](https://marketplace.visualstudio.com/search?term=sonarlint&target=VS&category=All%20categories&vsVersion=&sortBy=Relevance).
+
+In versions prior to v4.34, additional steps were required for some languages; see [this page for more details](https://github.com/SonarSource/sonarlint-visualstudio/wiki/%5BObsolete,-for-versions-prior-to-v4.34-only%5D-Support-for-Additional-Languages).
+
+## Installation
+
+SonarLint is available as [an extension for Visual Studio](https://learn.microsoft.com/en-us/visualstudio/ide/finding-and-using-visual-studio-extensions?view=vs-2022). 
+
+To install SonarLint from within Visual Studio:
+From Visual Studio, go to **Extensions** > **Manage Extensions** and search **SonarLint for Visual Studio**. 
+Select **SonarLint for Visual Studio** and click **Download**.
+
+The extension will be installed after all instances of Visual Studio have been closed.
+
+
+## Offline installation
+
+To install SonarLint offline, you must first download the SonarLint for Visual Studio executable file from the Visual Studio Marketplace. Administrators can download the plugin and distribute the installer internally if needed.
+
+1. Go to the [Visual Studio Marketplace](https://marketplace.visualstudio.com/search?term=sonarlint&target=VS&category=All%20categories&vsVersion=&sortBy=Relevance) and search for sonarlint. 
+2. Choose the SonarLint for Visual Studio version [2019](https://marketplace.visualstudio.com/items?itemName=SonarSource.SonarLintforVisualStudio2019) or [2022](https://marketplace.visualstudio.com/items?itemName=SonarSource.SonarLintforVisualStudio2022), that corresponds to your Visual Studio version.
+3. Click **Download**.
+4. Once the file is on your disk, double-click it to launch the installation.
+
+The extension will be installed after all instances of Visual Studio have been closed.
+
 
 ### Standalone mode
 By default SonarLint runs in standalone mode i.e. completely independent of SonarQube/SonarCloud.

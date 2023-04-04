@@ -116,7 +116,7 @@ Known limitations for file exclusions:
 It is not possible to unbind a project from the Visual Studio UI. See these instructions to remove a solution from Connected Mode:
 
 * For all languages except C# and VB: delete the .sonarlint folder that is located at the solution level.
-* For C# and VB projects: additional steps are required. Since these languages use Visual Studio’s ruleset mechanism, binding a project modifies the project files, so you’ll need to remove the lines added when you bound the project. See [the special configuration details here](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode-configuration-for--C%23-and-Visual-Basic-projects).
+* For C# and VB projects: additional steps are required. Because these languages use Visual Studio’s ruleset mechanism, binding a project modifies the project files, so you’ll need to remove the lines added when you bound the project. See [the special configuration details here](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode-configuration-for--C%23-and-Visual-Basic-projects).
 
 # Legacy connected mode
 Before SonarLint for Visual Studio (SLVS) version 4.0 (released in May 2018), Connected Mode behaved a bit differently:
