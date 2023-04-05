@@ -1,5 +1,5 @@
 # Overview
-You can connect SonarLint to SonarQube >= 6.7 or SonarCloud to benefit from the same rules and settings that are used to inspect your project on the server. SonarLint then hides in VS the issues that are marked as **Won’t Fix**, **False Positive** or **Fixed**.
+You can connect SonarLint to SonarQube 8.9+ or SonarCloud to benefit from the same rules and settings that are used to inspect your project on the server. SonarLint then hides in VS the issues that are marked as **Won’t Fix**, **False Positive**, or **Fixed**.
 
 Note: Connected Mode does not push or pull issues to or from the server. Rather, its purpose is to configure the IDE so that it uses the same settings as the server.
 
@@ -10,7 +10,7 @@ Having a SonarQube 8.9+ project or a SonarCloud project is required to run Sonar
 * C# (.csproj).
 * VB.NET (.vbproj).
 * C++ (*.vxcproj and CMake).
-* JavaScript and TypeScript in MSBuild projects or folder workspaces (from SLVS v6.7).
+* JavaScript and TypeScript in MSBuild projects or folder workspaces (from SonarLint for Visual Studio v6.7).
 
 ## Branch awareness
 
@@ -18,7 +18,7 @@ SonarLint’s branch awareness attempts to find the best matching branch from th
 
 SonarLint will automatically detect when the local git branch changes; and it will recalculate the closest Sonar branch in the background to know which taint issues and suppressions to fetch from the server (for example, issues marked as “safe” or “won’t fix” in SonarQube).
 
-SonarLint for Visual Studio only supports git and the git branch name with regard to branch matching. If the SonarLint’s branch awareness algorithm fails to detect a best match, taint vulnerabilities and issue suppressions will be pulled from the Sonar main branch by default.
+SLVS only supports git and the git branch name with regard to branch matching. If the SonarLint’s branch awareness algorithm fails to detect a best match, taint vulnerabilities and issue suppressions will be pulled from the Sonar main branch by default.
 
 
 # Connection Setup
@@ -48,7 +48,7 @@ In the **Username/Token** field, enter a [SonarQube](https://docs.sonarqube.org/
 Click **Connect** to set up the connection.
 
 #### Step 6
-(for SonarCloud only) Select the organization you want to bind to and click OK. To bind to a third-party organization that is not on the list, go to Other organizations and enter the [organization key](https://docs.sonarcloud.io/appendices/project-information/).
+(for SonarCloud only) Select the organization you want to bind to and click **OK**. To bind to a third-party organization that is not on the list, go to Other organizations and enter the [organization key](https://docs.sonarcloud.io/appendices/project-information/).
 
 The SonarQube tab now displays your projects; you will also see your organization if you are connected to SonarCloud.
 
@@ -57,7 +57,7 @@ The SonarQube tab now displays your projects; you will also see your organizatio
 # Extended Rule descriptions
 From v6.14 and newer, Extended rule descriptions written in SonarQube or SonarCloud are available in the **Sonar Rule Help** view container. Because they are written SonarQube or SonarCloud, you must be viewing your project while in Connected Mode.
 
-* You can extend rule descriptions in SonarQube and SonarCloud to let users know how your organization uses a particular rule or give more insight into a rule.
+* You can extend rule descriptions in [SonarQube](https://docs.sonarqube.org/latest/user-guide/rules/overview/#rule-details) and [SonarCloud](https://docs.sonarcloud.io/digging-deeper/rules/#rule-details) to let users know how your organization uses a particular rule or give more insight into a rule.
 * Note that the extension will be available to non-admin users as a normal part of the rule details.
 
 In your SonarQube or SonarCloud instance, go to the Rule you want to edit in the **Rules** tab, then click the **Extend Description** button to open a field box that will accept your Markdown-formatted text. What you add to the rule from your SonarQube or SonarCloud server will be seen in user’s instance of Visual Studio.
@@ -80,7 +80,7 @@ When you open a bound solution in Visual Studio, SonarLint automatically checks 
 
 [[images/ConnectedMode/CM_BindingUpdateMessage_v6_14.png|Bing Update Message]]
 
-# Updating a binding
+## Updating a binding
 In most cases, there should be no need to trigger a manual update on your Connected Mode binding to sync suppressed issues. However, changes made to the quality profile on the server will affect local files on your disc and those files might be under source control. Therefore, to sync changes from your quality profile, the Connected Mode binding must be updated from time to time. 
 
 To manually trigger an update to your Connected Mode binding, go **Team Explorer** > **SonarQube**, right-click the project whose binding you want to update, and click **Update**:
@@ -109,7 +109,7 @@ You must **Update** your binding to refresh the `sonar.setting.json` file with e
 Known limitations for file exclusions:
 
 * Supported Languages: C, C++, JavaScript, TypeScript, and Secrets.
-* Patterns should start with "**/"
+* Patterns should start with `**/`
 * Multicriteria and Test exclusions are not supported. SonarLint for Visual Studio only supports Global Source File Exclusions, Source File Exclusions, and Source File Inclusions when setting the analysis scope. See the pages about file inclusion and exclusion on [SonarQube](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/#file-exclusion-and-inclusion) and [Sonarcloud](https://docs.sonarcloud.io/advanced-setup/analysis-scope/#file-exclusion-and-inclusion) in their documentation.
 
 # Unbinding a project
@@ -119,11 +119,11 @@ It is not possible to unbind a project from the Visual Studio UI. See these inst
 * For C# and VB projects: additional steps are required. Because these languages use Visual Studio’s ruleset mechanism, binding a project modifies the project files, so you’ll need to remove the lines added when you bound the project. See [the special configuration details here](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode-configuration-for--C%23-and-Visual-Basic-projects).
 
 # Legacy connected mode
-Before SonarLint for Visual Studio (SLVS) version 4.0 (released in May 2018), Connected Mode behaved a bit differently:
+Before SonarLint for Visual Studio version 4.0 (released in May 2018), Connected Mode behaved a bit differently:
 * The appropriate NuGet package for the `SonarAnalyzer.CSharp/SonarAnalyzer.VisualBasic` analyzers were added to each project.
 * The Connected Mode settings were saved in a solution-level folder called SonarQube in a file called `SolutionBinding.sqconfig`.
 
-In SLVS 4.0 and later:
+In SonarLint for Visual Studio version 4.0 and later:
 * The analyzer NuGet packages are no longer installed in any project
 * The settings are saved in a solution-level folder called `.sonarlint` in a file called `[solution name].slconfig`. 
 
