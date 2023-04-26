@@ -29,6 +29,13 @@ Check the rules to see what SonarLint can do for you:
 
 You will benefit from the following code analyzers: [SonarC#](https://redirect.sonarsource.com/plugins/csharp.html), [SonarVB](https://redirect.sonarsource.com/plugins/vbnet.html), [SonarCFamily for C/C++](https://redirect.sonarsource.com/plugins/cpp.html) and [SonarJS](https://redirect.sonarsource.com/plugins/javascript.html).
 
+## Sonar Rule Help
+
+From SonarLint for Visual Studio v6.14+, users are able to visualize descriptive and educational content associated with each issue. Simply select the issue’s rule as shown below to open the **Sonar Rule Help** view.
+
+[[images/Home/slvs-sonar-rule-help.gif|Sonar Rule Help]]
+
+The Sonar Rule Help view brings rule descriptions and patch instructions relevant to the library or framework you’re using, directly into the IDE.
 
 ## Requirements
 
