@@ -18,13 +18,14 @@ You can access the detailed rule description directly from the issue in the Erro
 
 ## Rules
 
-Check the rules to see what SonarLint can do for you:
+Check the rules to see what SonarLint for Visual Studio can do for you:
 
 - [C# rules](https://rules.sonarsource.com/csharp)
 - [VB.NET rules](https://rules.sonarsource.com/vbnet)
 - [JavaScript rules](https://rules.sonarsource.com/javascript)
 - [TypeScript rules](https://rules.sonarsource.com/typescript)
 - [C/C++ rules](https://rules.sonarsource.com/cpp)
+- [CSS rules](https://rules.sonarsource.com/css) (from SonarLint for Visual Studio v6.16)
 - [Secrets detection rules](https://rules.sonarsource.com/secrets)
 
 You will benefit from the following code analyzers: [SonarC#](https://redirect.sonarsource.com/plugins/csharp.html), [SonarVB](https://redirect.sonarsource.com/plugins/vbnet.html), [SonarCFamily for C/C++](https://redirect.sonarsource.com/plugins/cpp.html) and [SonarJS](https://redirect.sonarsource.com/plugins/javascript.html).

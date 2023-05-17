@@ -7,10 +7,11 @@ Note: Connected Mode does not push or pull issues to or from the server. Rather,
 
 Having a SonarQube 8.9+ project or a SonarCloud project is required to run SonarLint for Visual Studio in Connected Mode. The following languages and Visual Studio project types are supported:
 
-* C# (.csproj).
-* VB.NET (.vbproj).
-* C++ (*.vxcproj and CMake).
-* JavaScript and TypeScript in MSBuild projects or folder workspaces (from SonarLint for Visual Studio v6.7).
+* C# (.csproj)
+* VB.NET (.vbproj)
+* C++ (*.vxcproj and CMake)
+* [CSS rules](https://rules.sonarsource.com/css) (from SonarLint for Visual Studio v6.16)
+* JavaScript and TypeScript in MSBuild projects or folder workspaces (from SonarLint for Visual Studio v6.7)
 
 ## Branch awareness
 
