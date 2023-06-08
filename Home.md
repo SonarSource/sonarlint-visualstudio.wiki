@@ -24,7 +24,7 @@ Check the rules to see what SonarLint for Visual Studio can do for you:
 - [VB.NET rules](https://rules.sonarsource.com/vbnet)
 - [JavaScript rules](https://rules.sonarsource.com/javascript)
 - [TypeScript rules](https://rules.sonarsource.com/typescript)
-- [C/C++ rules](https://rules.sonarsource.com/cpp)
+- [C](https://rules.sonarsource.com/c) and [C++ rules](https://rules.sonarsource.com/cpp) 
 - [CSS rules](https://rules.sonarsource.com/css) (from SonarLint for Visual Studio v6.16)
 - [Secrets detection rules](https://rules.sonarsource.com/secrets)
 
