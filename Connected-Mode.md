@@ -109,7 +109,7 @@ You must **Update** your binding to refresh the `sonar.setting.json` file with e
 
 Known limitations for file exclusions:
 
-* Supported Languages: C# & VB (.NET support in SonarLint v6.15+), C, C++, JavaScript, TypeScript, and Secrets.
+* Supported Languages: C# & VB (.NET support in SonarLint v6.15+), C, C++, CSS, JavaScript, TypeScript, and Secrets.
 * Patterns should start with `**/`
 * Multicriteria and Test exclusions are not supported. SonarLint for Visual Studio only supports Global Source File Exclusions, Source File Exclusions, and Source File Inclusions when setting the analysis scope. See the pages about file inclusion and exclusion on [SonarQube](https://docs.sonarqube.org/latest/project-administration/narrowing-the-focus/#file-exclusion-and-inclusion) and [Sonarcloud](https://docs.sonarcloud.io/advanced-setup/analysis-scope/#file-exclusion-and-inclusion) in their documentation.
 
