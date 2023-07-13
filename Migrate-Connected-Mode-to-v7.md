@@ -16,6 +16,7 @@ To help automate the migration process, SonarLint for Visual Studio 7.0 provides
 
 * If you did not customize your binding settings in earlier versions, the wizard should be able to complete the migration without error.
 * If you did customize your binding settings, you might need to manually undo your changes. 
+* If you are upgrading from a legacy version of Sonarlint (version 3.10 or earlier), please skip directly to the [Migrating from a legacy version](#migrating-from-a-legacy-version) header below for instructions.
 
 It is recommended to first run the wizard; once completed, SonarLint will announce whether or not the migration was successful. Please check the [instructions below](#if-the-wizard-cannot-make-changes-automatically) about what to do with the wizard logs if there is an error.
 
@@ -59,6 +60,10 @@ To manually remove the setting, you will need to:
 Once complete, commit the change to source control to complete the process.
 
 If you have problems with the migration, please open a thread in the [Visual Studio Community Forum](https://community.sonarsource.com/tags/c/sl/visual-studio/35/connected_mode) and tag it with the tags `connected_mode` and `migration`.
+
+# Migrating from a legacy version
+
+If you are upgrading from a legacy version of Sonarlint for Visual Studio (version 3.10 or earlier), the migration must be done manually. In addition to the deletion of all SonarLint-related folders as described above (in [If the wizard cannot make changes automatically](#if-the-wizard-cannot-make-changes-automatically)), you must delete the SonarQube folder from the project before binding again to SonarQube or SonarCloud.
 
 # Additional notes for Tfvc users
 If you are using Team Foundation Version Control **and** have C# or VB.NET projects in your solution it is possible that you will see some additional dialogs from Tfvc appearing when the migration finishes. If your solution does not contain C# or VB.NET projects you can disregard the rest of this section.
