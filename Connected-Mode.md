@@ -138,6 +138,7 @@ Before SonarLint for Visual Studio version 7.0 (released in June 2023), Connecte
 Before SonarLint for Visual Studio version 4.0 (released in May 2018), Connected Mode behaved a bit differently:
 * The appropriate NuGet package for the `SonarAnalyzer.CSharp/SonarAnalyzer.VisualBasic` analyzers were added to each project.
 * The Connected Mode settings were saved in a solution-level folder called SonarQube in a file called `SolutionBinding.sqconfig`.
+* If you are upgrading to version 7.0 from Sonarlint version 3.10 or earlier, please check the [Migrating from a legacy version](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Migrate-Connected-Mode-to-v7#migrating-from-a-legacy-version) paragraph for instructions.
 
 In SonarLint for Visual Studio version 4.0 and later:
 * The analyzer NuGet packages are no longer installed in any project
