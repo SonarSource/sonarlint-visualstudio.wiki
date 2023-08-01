@@ -1,4 +1,28 @@
-Starting with version 4.29, SonarLint now provides a way to investigate [Security Hotspots](https://docs.sonarqube.org/latest/user-guide/security-hotspots/) found on your [SonarQube](https://www.sonarqube.org/) server. This is an integration feature: when viewing a hotspot on your SonarQube server in your browser, you will notice a new button named "Open in IDE"; clicking on the button whilst your Visual Studio is open will open the hotspot's code file in your IDE. 
+A security hotspot highlights a security-sensitive piece of code that the developer needs to review. Upon review, you'll either find there is no threat or you need to apply a fix to secure the code. For more information about Security Hotspots, take a look at the [SonarQube](https://docs.sonarsource.com/sonarqube/latest/user-guide/security-hotspots/) and [SonarCloud](https://docs.sonarcloud.io/digging-deeper/security-hotspots/) documentation.
+
+## Local hotspot analysis
+
+From SonarLint for Visual Studio version 7.1, it is possible to detect and report hotspots locally for C, C++, and JS/TS languages. Requirements include running SonarLint in Connected Mode and being bound to a project in SonarQube 9.7+ or to a project in SonarCloud. 
+
+Note that security hotspots have been reported by SonarLint since version 4.29, but only when running in Connected Mode with SonarQube 8.9+. 
+
+Improvements with v7.1 include the local detection of security hotspots and the option to report hotspots found by SonarCloud. When running in [Connected Mode](https://github.com/SonarSource/sonarlint-visualstudio/wiki/Connected-Mode) with SonarQube or SonarCloud, security hotspot analysis rules for the applicable languages will be run each time a local analysis is triggered.
+
+
+### Newly detected Hotspots
+
+Locally found hotspots will be highlighted in the editor using the charecteristic SonarLint squiggles. In addition, a list of all locally found hotspots will be found in the new Local Security Hotspots tool window, which will open and close automatically when there is a local hotspot to report. Selecting the rule key of your hotspot in the Local Security Hotspots tool window will open the [Sonar Rule Help](https://github.com/SonarSource/sonarlint-visualstudio/wiki#sonar-rule-help) window where you can review descriptive and educational content associated with the hotspot.
+
+
+### Already known hotspots
+
+Hotspots already detected by SonarQube/SonarCloud server are shown in the Sonar Local Security Hotspot tool window. Newly detected hotspots that are matched to already known hotspots marked as Fixed or Safe on the server, will not be shown. 
+
+Note that previous behaviors of already known hotspots, such as SonarQube’s Open in IDE feature, remain unchanged; only the name of the tool window is updated in SonarLint v7.1.
+
+## Open in IDE from SonarQube
+
+From SonarLint for Visual Studio version 4.29, SonarLint provides a way to investigate [Security Hotspots](https://docs.sonarqube.org/latest/user-guide/security-hotspots/) found on your [SonarQube](https://www.sonarqube.org/) server. This is an integration feature: when viewing a hotspot on your SonarQube server, you will notice a button named **Open in IDE**; selecting that button while Visual Studio is running will open the hotspot's code file in the IDE. 
 
 ## Feature requirements
 
