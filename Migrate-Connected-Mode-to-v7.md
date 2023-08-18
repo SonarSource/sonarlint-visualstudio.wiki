@@ -1,3 +1,14 @@
+> ## ⓘ **Information**
+>
+>>**The content on this page has moved**: [**https://docs.sonarsource.com/sonarlint/visual-studio/team-features/migrate-connected-mode-to-v7/**](https://docs.sonarsource.com/sonarlint/visual-studio/team-features/migrate-connected-mode-to-v7/)  
+>
+>The SonarLint documentation has moved! Please visit [https://docs.sonarsource.com/sonarlint/intellij/](https://docs.sonarsource.com/sonarlint/intellij/) to have a look at the new documentation website. We’ve improved the documentation as a whole, integrated the four SonarLint IDE extension docs together, and moved everything under the sonarsource.com domain to share a home with the SonarQube docs (SonarCloud to come in Q3 of 2023).
+>
+>*These GitHub wikis will no longer be updated after October 1st, 2023* but no worries, we’ll keep them around for a while for those running previous versions of SonarLint for IntelliJ.
+>
+
+# Overview
+
 SonarLint for Visual Studio 7.0+ no longer stores the Connected Mode settings files in a location that could be under source control, and no longer modifies C# and VB.NET project files to configure the analysis rules.
 
 This makes binding a solution for the first time much simpler because no source-controlled files will be modified. However, any solutions that were bound using the old configuration model will need to have their configuration settings migrated to the new model.
