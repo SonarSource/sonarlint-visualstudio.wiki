@@ -1,6 +1,6 @@
 > ## ⓘ **Information**
 >
->>**The content on this page has moved**: [**https://docs.sonarsource.com/sonarlint/visual-studio/using-sonarlint/rules/**](https://docs.sonarsource.com/sonarlint/visual-studio/using-sonarlint/rules/)  
+>>**The content on this page has moved**: [**https://docs.sonarsource.com/sonarlint/visual-studio/using-sonarlint/rules/#secrets-detection**](https://docs.sonarsource.com/sonarlint/visual-studio/using-sonarlint/rules/#secrets-detection)  
 >
 >The SonarLint documentation has moved! Please visit [https://docs.sonarsource.com/sonarlint/visual-studio/](https://docs.sonarsource.com/sonarlint/visual-studio/) to have a look at the new documentation website. We’ve improved the documentation as a whole, integrated the four SonarLint IDE extension docs together, and moved everything under the sonarsource.com domain to share a home with the SonarQube docs (SonarCloud to come in Q3 of 2023).
 >
