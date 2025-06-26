@@ -45,6 +45,7 @@ From SonarLint for Visual Studio v6.14+, users are able to visualize descriptive
 
 [[images/Home/slvs-sonar-rule-help.gif|Sonar Rule Help]]
 
+
 The Sonar Rule Help view brings rule descriptions and patch instructions relevant to the library or framework you’re using, directly into the IDE.
 
 ## Requirements
